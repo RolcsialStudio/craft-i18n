@@ -1,0 +1,4192 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: craft-i18n common\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "% of all commits"
+msgstr "அனைத்து கமிட்களிலும் %"
+
+msgid "(Custom)"
+msgstr "(தனிப்பயன்)"
+
+msgid "(none)"
+msgstr "(எதுவுமில்லை)"
+
+msgid "1 file"
+msgstr "1 கோப்பு"
+
+msgid "16 bit"
+msgstr "16 பிட்"
+
+msgid "24 bit"
+msgstr "24 பிட்"
+
+msgid "24 bits/pixel"
+msgstr "24 பிட்/பிக்சல்"
+
+msgid "32 bit"
+msgstr "32 பிட்"
+
+msgid "32 bits/pixel"
+msgstr "32 பிட்/பிக்சல்"
+
+msgid "8 bit"
+msgstr "8 பிட்"
+
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "{installed} மூலத்தின் ஓர் எழுத்துரு அகற்றப்படுகிறது. அது முடிந்ததும் மீண்டும் முயலவும்."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "எழுத்துருச் சேமிப்பகத்திற்கு வெளியே நிறுவப்பட்ட ஓர் எழுத்துருவுக்கு ஏற்கனவே {family} அல்லது அதன் பாணிகளில் ஒன்றின் பெயர் உள்ளது, அதை எழுத்துருச் சேமிப்பகத்தால் மாற்ற முடியாது. {source} பதிப்பை நிறுவ, முதலில் அந்த எழுத்துருவை உங்கள் கணினியின் எழுத்துருக் கருவிகளால் அகற்றவும்."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "எழுத்துருச் சேமிப்பகத்திற்கு வெளியே நிறுவப்பட்ட ஓர் எழுத்துருவுக்கு இதே பெயர் உள்ளது. இந்த எழுத்துருவை நிறுவ, அதை உங்கள் கணினியின் எழுத்துருக் கருவிகளால் அகற்றவும்."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "புதிய எழுத்துருப் பட்டியலை முழுமையாகப் பயன்படுத்த இயலவில்லை, எனவே தற்போதைய பட்டியலே தொடரும்."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "புதிய எழுத்துருப் பட்டியல் சரிபார்ப்பில் தோல்வியடைந்தது, எனவே அது பயன்படுத்தப்படவில்லை."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "புதிய எழுத்துருப் பட்டியலுக்குச் செயலியைப் புதுப்பிக்க வேண்டும்."
+
+msgid "About"
+msgstr "பற்றி"
+
+msgid "Absolute"
+msgstr "தனிநிலை"
+
+msgid "Absolute Colorimetric"
+msgstr "தனிநிலை நிற அளவியல்"
+
+msgid "Accented Edges"
+msgstr "அழுத்தமான விளிம்புகள்"
+
+msgid "Accessibility"
+msgstr "அணுகல்தன்மை"
+
+msgid "Accurate"
+msgstr "துல்லியமான"
+
+msgid "Actions"
+msgstr "செயல்கள்"
+
+msgid "Activate Panel"
+msgstr "பலகத்தைச் செயல்படுத்து"
+
+msgid "Active"
+msgstr "செயலில் உள்ளது"
+
+msgid "Actual Size"
+msgstr "உண்மையான அளவு"
+
+msgid "Adaptive"
+msgstr "தகவமைவு"
+
+msgid "Add"
+msgstr "சேர்"
+
+msgid "Add a comment"
+msgstr "கருத்தைச் சேர்"
+
+msgid "Add Guide"
+msgstr "வழிகாட்டி கோட்டைச் சேர்"
+
+msgid "Add to Dictionary"
+msgstr "அகராதியில் சேர்"
+
+msgid "Add to favorites"
+msgstr "பிடித்தவற்றில் சேர்"
+
+msgid "Add to Swatches"
+msgstr "வண்ண மாதிரிகளில் சேர்"
+
+msgid "Adjust"
+msgstr "சரிசெய்"
+
+msgid "Adjustments"
+msgstr "சரிசெய்தல்கள்"
+
+msgid "Advanced"
+msgstr "மேம்பட்டவை"
+
+msgid "Align"
+msgstr "சீரமை"
+
+msgid "Align center"
+msgstr "நடுவில் சீரமை"
+
+msgid "Align Left"
+msgstr "இடதுபுறம் சீரமை"
+
+msgid "Align left"
+msgstr "இடதுபுறம் சீரமை"
+
+msgid "Align Right"
+msgstr "வலதுபுறம் சீரமை"
+
+msgid "Align right"
+msgstr "வலதுபுறம் சீரமை"
+
+msgid "Align Text"
+msgstr "உரையைச் சீரமை"
+
+msgid "Align to Selection"
+msgstr "தேர்வுக்கேற்பச் சீரமை"
+
+msgid "Alignment"
+msgstr "சீரமைப்பு"
+
+msgid "Alignment:"
+msgstr "சீரமைப்பு:"
+
+msgid "All"
+msgstr "அனைத்தும்"
+
+msgid "All Caps"
+msgstr "அனைத்தும் பெரிய எழுத்துகள்"
+
+msgid "All Categories"
+msgstr "அனைத்து வகைகளும்"
+
+msgid "All files"
+msgstr "அனைத்து கோப்புகளும்"
+
+msgid "All Layers"
+msgstr "அனைத்து அடுக்குகளும்"
+
+msgid "All pages"
+msgstr "அனைத்துப் பக்கங்களும்"
+
+msgid "All Slices"
+msgstr "அனைத்துத் துண்டுகளும்"
+
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "பதிவிறக்கங்களை அனுமதி"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "எழுத்துருப் பதிவிறக்கங்களை அனுமதிக்கவா?"
+
+msgid "Alpha"
+msgstr "ஆல்பா"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Always"
+msgstr "எப்போதும்"
+
+msgid "Amount"
+msgstr "தொகை"
+
+msgid "Amount:"
+msgstr "தொகை:"
+
+msgid "Angle"
+msgstr "கோணம்"
+
+msgid "Angle:"
+msgstr "கோணம்:"
+
+msgid "Angular"
+msgstr "கோணவடிவம்"
+
+msgid "Animation"
+msgstr "அசைவூட்டம்"
+
+msgid "Animation effects"
+msgstr "அசைவூட்ட விளைவுகள்"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "முதலில் பதிவிறக்கங்கள் பற்றிய கேள்விக்குப் பதிலளிக்கவும்."
+
+msgid "Anti-Alias"
+msgstr "விளிம்பு மென்மையாக்கல்"
+
+msgid "Anti-alias"
+msgstr "விளிம்பு மென்மையாக்கல்"
+
+msgid "Any"
+msgstr "ஏதேனும்"
+
+msgid "Appearance"
+msgstr "தோற்றம்"
+
+msgctxt "theme"
+msgid "Appearance"
+msgstr "தோற்றப்பாணி"
+
+msgid "Appearance Settings…"
+msgstr "தோற்ற அமைப்புகள்…"
+
+msgid "Application"
+msgstr "பயன்பாடு"
+
+msgid "Apply"
+msgstr "பயன்படுத்து"
+
+msgid "Apply Character Style"
+msgstr "எழுத்துப் பாணியைப் பயன்படுத்து"
+
+msgid "Apply Data Set"
+msgstr "தரவுத் தொகுப்பைப் பயன்படுத்து"
+
+msgid "Apply to:"
+msgstr "இதற்குப் பயன்படுத்து:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "{family} எழுத்துருவைப் பயன்படுத்து"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "{style} பாணியைப் பயன்படுத்து"
+
+msgid "Arc"
+msgstr "வில்"
+
+msgid "Area"
+msgstr "பரப்பு"
+
+msgid "Arrange"
+msgstr "ஒழுங்குபடுத்து"
+
+msgid "Arrow"
+msgstr "அம்புக்குறி"
+
+msgid "Arrows"
+msgstr "அம்புக்குறிகள்"
+
+msgid "Artboard"
+msgstr "கலைப்பலகை"
+
+msgid "Artboards"
+msgstr "கலைப்பலகைகள்"
+
+msgid "ArtCraft"
+msgstr "ArtCraft"
+
+msgid "ArtCraft Website"
+msgstr "ArtCraft இணையதளம்"
+
+msgid "ArtCraft website"
+msgstr "ArtCraft இணையதளம்"
+
+msgid "Artistic"
+msgstr "கலைநயம்"
+
+msgid "Ascending"
+msgstr "ஏறுவரிசை"
+
+msgid "Aspect Ratio"
+msgstr "பக்க விகிதம்"
+
+msgid "Assign"
+msgstr "ஒதுக்கு"
+
+msgid "Assign Profile…"
+msgstr "சுயவிவரத்தை ஒதுக்கு…"
+
+msgid "Audio"
+msgstr "ஒலி"
+
+msgid "Author"
+msgstr "ஆசிரியர்"
+
+msgid "Author:"
+msgstr "ஆசிரியர்:"
+
+msgid "Auto"
+msgstr "தானியங்கி"
+
+msgid "Auto ({percent}%)"
+msgstr "தானியங்கி ({percent}%)"
+
+msgid "Auto Color"
+msgstr "தானியங்கி நிறம்"
+
+msgid "Automate"
+msgstr "தானியக்கு"
+
+msgid "Automatic"
+msgstr "தானியங்கி"
+
+msgid "Automatically"
+msgstr "தானாகவே"
+
+#, fuzzy
+msgid "AutoSave"
+msgstr "தானியங்கிச் சேமிப்பு"
+
+msgid "Available"
+msgstr "கிடைக்கிறது"
+
+msgid "Average"
+msgstr "சராசரி"
+
+msgid "Background"
+msgstr "பின்னணி"
+
+msgid "Background Color"
+msgstr "பின்னணி நிறம்"
+
+msgid "Background Contents"
+msgstr "பின்னணி உள்ளடக்கம்"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+msgid "Balance"
+msgstr "சமநிலை"
+
+msgid "Bar"
+msgstr "பட்டை"
+
+msgid "Baseline"
+msgstr "அடிப்படைக்கோடு"
+
+msgid "Baseline Shift"
+msgstr "அடிப்படைக்கோடு நகர்வு"
+
+msgid "Basic"
+msgstr "அடிப்படை"
+
+msgid "Basic Latin"
+msgstr "அடிப்படை இலத்தீன்"
+
+msgid "Batch"
+msgstr "தொகுதிச் செயல்"
+
+msgid "Batch…"
+msgstr "தொகுதிச் செயல்…"
+
+msgid "Bend:"
+msgstr "வளைவு:"
+
+msgid "Bicubic"
+msgstr "பைகியூபிக்"
+
+msgid "Binary assets added"
+msgstr "பைனரி சொத்துகள் சேர்க்கப்பட்டன"
+
+msgid "Binary assets removed"
+msgstr "பைனரி சொத்துகள் அகற்றப்பட்டன"
+
+msgid "Bitmap"
+msgstr "பிட்மேப்"
+
+msgid "Black"
+msgstr "கருப்பு"
+
+msgid "Black & White"
+msgstr "கருப்பு வெள்ளை"
+
+msgid "Black and white"
+msgstr "கருப்பு வெள்ளை"
+
+msgid "Black Intensity"
+msgstr "கருப்பின் தீவிரம்"
+
+msgid "Blacks"
+msgstr "கருப்புகள்"
+
+msgid "Blend Mode"
+msgstr "கலப்பு முறை"
+
+msgid "Blending Mode"
+msgstr "கலப்பு முறை"
+
+msgid "Block"
+msgstr "தொகுதி"
+
+msgid "Blocks"
+msgstr "தொகுதிகள்"
+
+msgid "Blue"
+msgstr "நீலம்"
+
+msgid "Blur"
+msgstr "மங்கலாக்கு"
+
+msgid "Blur Angle"
+msgstr "மங்கல் கோணம்"
+
+msgid "Bold"
+msgstr "தடித்த"
+
+msgid "Border"
+msgstr "எல்லை"
+
+msgid "Border Thickness"
+msgstr "எல்லைத் தடிமன்"
+
+msgid "Borders"
+msgstr "எல்லைகள்"
+
+msgid "Both"
+msgstr "இரண்டும்"
+
+msgid "Both sides"
+msgstr "இருபுறமும்"
+
+msgid "Bottom"
+msgstr "கீழ்"
+
+msgid "Bottom Left"
+msgstr "கீழ் இடது"
+
+msgid "Bottom Right"
+msgstr "கீழ் வலது"
+
+msgid "Bottom:"
+msgstr "கீழ்:"
+
+msgid "Break Link"
+msgstr "இணைப்பைத் துண்டி"
+
+msgid "Brick"
+msgstr "செங்கல்"
+
+msgid "Brightness"
+msgstr "பிரகாசம்"
+
+msgid "Bring Forward"
+msgstr "முன்னே கொண்டுவா"
+
+msgid "Bring to Front"
+msgstr "முன்னணிக்குக் கொண்டுவா"
+
+msgid "Brown"
+msgstr "பழுப்பு"
+
+msgid "Browse"
+msgstr "உலாவு"
+
+msgid "Browse…"
+msgstr "உலாவு…"
+
+msgid "Brush Size"
+msgstr "தூரிகை அளவு"
+
+msgid "Brush Strokes"
+msgstr "தூரிகைத் தீற்றல்கள்"
+
+msgid "Brushes"
+msgstr "தூரிகைகள்"
+
+msgid "Bulge"
+msgstr "வீக்கம்"
+
+msgid "Bullet"
+msgstr "புள்ளிக்குறி"
+
+msgid "Burlap"
+msgstr "சணல்துணி"
+
+msgid "Calculate"
+msgstr "கணக்கிடு"
+
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "எழுத்துருப் பட்டியலைத் திறக்க இயலவில்லை"
+
+msgid "Cancel"
+msgstr "ரத்துசெய்"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "பதிவிறக்கத்தை ரத்துசெய்"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "{family} பதிவிறக்கத்தை ரத்துசெய்"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "{style} பாணியின் பதிவிறக்கத்தை ரத்துசெய்"
+
+msgid "Canvas"
+msgstr "கேன்வாஸ்"
+
+msgid "Caption"
+msgstr "படவிளக்கம்"
+
+msgid "Cascade"
+msgstr "அடுக்கடுக்காக அமை"
+
+msgid "Case Sensitive"
+msgstr "பெரிய/சிறிய எழுத்தை வேறுபடுத்து"
+
+msgid "Category"
+msgstr "வகை"
+
+msgid "Category:"
+msgstr "வகை:"
+
+msgid "Cell Size"
+msgstr "கலத்தின் அளவு"
+
+msgid "Center"
+msgstr "மையம்"
+
+msgid "Center X"
+msgstr "மையம் X"
+
+msgid "Center Y"
+msgstr "மையம் Y"
+
+msgid "Centered"
+msgstr "மையப்படுத்தியது"
+
+msgid "Centimeters"
+msgstr "சென்டிமீட்டர்"
+
+msgid "Chamfer"
+msgstr "விளிம்புச்சரிவு"
+
+msgid "Change"
+msgstr "மாற்று"
+
+msgid "Change All"
+msgstr "அனைத்தையும் மாற்று"
+
+msgid "Change Case"
+msgstr "எழுத்து வகையை மாற்று"
+
+msgid "Change Panel Layout"
+msgstr "பலக அமைப்பை மாற்று"
+
+msgid "Channel"
+msgstr "சேனல்"
+
+msgid "Channel Mixer"
+msgstr "சேனல் கலப்பி"
+
+msgid "Channels"
+msgstr "சேனல்கள்"
+
+msgid "Character"
+msgstr "எழுத்து"
+
+msgid "Character Styles"
+msgstr "எழுத்துப் பாணிகள்"
+
+msgid "Characters"
+msgstr "எழுத்துகள்"
+
+msgid "Check for Updates"
+msgstr "புதுப்பிப்புகளைச் சரிபார்"
+
+msgid "Check for updates"
+msgstr "புதுப்பிப்புகளைச் சரிபார்"
+
+msgid "Check Spelling…"
+msgstr "எழுத்துப்பிழையைச் சரிபார்…"
+
+msgid "Checkerboard"
+msgstr "சதுரங்கப் பலகை"
+
+msgid "Choose…"
+msgstr "தேர்ந்தெடு…"
+
+msgid "Circle"
+msgstr "வட்டம்"
+
+msgid "City"
+msgstr "நகரம்"
+
+msgid "Clarity"
+msgstr "தெளிவு"
+
+msgid "Classic"
+msgstr "பாரம்பரிய"
+
+msgid "Clear"
+msgstr "அழி"
+
+msgid "Clear All"
+msgstr "அனைத்தையும் அழி"
+
+msgid "Clear Guides"
+msgstr "வழிகாட்டி கோடுகளை அழி"
+
+msgid "Clear History"
+msgstr "வரலாற்றை அழி"
+
+msgid "Clear Recent Files"
+msgstr "சமீபத்திய கோப்புகளை அழி"
+
+msgid "Clipboard"
+msgstr "கிளிப்போர்டு"
+
+msgid "Clipping Mask"
+msgstr "வெட்டு மறைப்பு"
+
+msgid "Clone"
+msgstr "குளோன் செய்"
+
+msgid "Close"
+msgstr "மூடு"
+
+msgid "Close (Esc)"
+msgstr "மூடு (Esc)"
+
+msgid "Close All"
+msgstr "அனைத்தையும் மூடு"
+
+msgid "Close Panel"
+msgstr "பலகத்தை மூடு"
+
+msgid "Cmd"
+msgstr "Cmd"
+
+msgid "CMYK Color"
+msgstr "CMYK நிறம்"
+
+msgid "CMYK:"
+msgstr "CMYK:"
+
+msgid "Coarse Dots"
+msgstr "கரடுமுரடான புள்ளிகள்"
+
+msgid "Collapse"
+msgstr "சுருக்கு"
+
+msgid "Collate"
+msgstr "வரிசைப்படுத்து"
+
+msgid "Color"
+msgstr "நிறம்"
+
+msgid "Color Balance"
+msgstr "நிறச் சமநிலை"
+
+msgid "Color Burn"
+msgstr "நிற எரிப்பு"
+
+msgid "Color Dodge"
+msgstr "நிறத் தவிர்ப்பு"
+
+msgid "Color Management"
+msgstr "நிற மேலாண்மை"
+
+msgid "Color Mode"
+msgstr "நிற முறை"
+
+msgid "Color Picker"
+msgstr "நிறத் தேர்வி"
+
+msgid "Color Settings"
+msgstr "நிற அமைப்புகள்"
+
+msgid "Color Settings…"
+msgstr "நிற அமைப்புகள்…"
+
+msgid "Color Space"
+msgstr "நிற வெளி"
+
+msgid "Color Swatches"
+msgstr "நிற மாதிரிகள்"
+
+msgid "Color Table"
+msgstr "நிற அட்டவணை"
+
+msgid "Color:"
+msgstr "நிறம்:"
+
+msgid "Colorize"
+msgstr "நிறமூட்டு"
+
+msgid "Colors"
+msgstr "நிறங்கள்"
+
+msgid "Colors:"
+msgstr "நிறங்கள்:"
+
+msgid "Color…"
+msgstr "நிறம்…"
+
+msgid "Colour"
+msgstr "நிறம்"
+
+msgid "Column width"
+msgstr "நெடுவரிசை அகலம்"
+
+msgid "Columns"
+msgstr "நெடுவரிசைகள்"
+
+msgid "Columns:"
+msgstr "நெடுவரிசைகள்:"
+
+msgid "Combine"
+msgstr "இணை"
+
+msgid "Command"
+msgstr "கட்டளை"
+
+msgid "Commands:"
+msgstr "கட்டளைகள்:"
+
+msgid "Comment"
+msgstr "கருத்து"
+
+msgid "Comments"
+msgstr "கருத்துகள்"
+
+msgid "Commits"
+msgstr "கமிட்கள்"
+
+msgid "Community"
+msgstr "சமூகம்"
+
+msgid "Company"
+msgstr "நிறுவனம்"
+
+msgid "Compare"
+msgstr "ஒப்பிடு"
+
+msgid "Comparison"
+msgstr "ஒப்பீடு"
+
+msgid "Compatibility"
+msgstr "இணக்கத்தன்மை"
+
+msgid "Composite"
+msgstr "கூட்டு"
+
+msgid "Compression"
+msgstr "சுருக்குதல்"
+
+msgid "Cone"
+msgstr "கூம்பு"
+
+msgid "Contains"
+msgstr "கொண்டுள்ளது"
+
+msgid "Continue"
+msgstr "தொடர்"
+
+msgid "Contrast"
+msgstr "மாறுபாடு"
+
+msgid "Contributors"
+msgstr "பங்களிப்பாளர்கள்"
+
+msgid "Convert"
+msgstr "மாற்றியமை"
+
+msgid "Convert to Shape"
+msgstr "வடிவமாக மாற்றியமை"
+
+msgid "Convert to sRGB"
+msgstr "sRGB ஆக மாற்றியமை"
+
+msgid "Copies"
+msgstr "நகல்கள்"
+
+msgid "Copies:"
+msgstr "நகல்கள்:"
+
+msgid "Copy"
+msgstr "நகலெடு"
+
+msgid "Copyright"
+msgstr "பதிப்புரிமை"
+
+msgid "Copyrighted"
+msgstr "பதிப்புரிமை உள்ளது"
+
+msgid "Corner"
+msgstr "மூலை"
+
+msgid "Corners"
+msgstr "மூலைகள்"
+
+msgid "Correction"
+msgstr "திருத்தம்"
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "புதிய எழுத்துருப் பட்டியல் உள்ளதா எனப் பார்க்க இயலவில்லை. செயலியுடன் வந்த பட்டியல் காட்டப்படுகிறது."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "புதிய எழுத்துருப் பட்டியல் உள்ளதா எனப் பார்க்க இயலவில்லை. {date} தேதியிட்ட பட்டியல் காட்டப்படுகிறது."
+
+msgid "Couldn't open {name}: {e}"
+msgstr "{name}-ஐத் திறக்க முடியவில்லை: {e}"
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+msgctxt "@msg"
+msgid "Couldn't open {name}: {e}"
+msgstr "{name}-ஐத் திறக்க முடியவில்லை: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "உங்கள் கணினியின் எழுத்துருக் கோப்புறையிலிருந்து நகல்களை அகற்ற இயலவில்லை: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "இந்தக் குடும்பம் எங்கு கிடைக்க வேண்டும் என்பதைச் சேமிக்க இயலவில்லை: {error}"
+
+msgid "Country"
+msgstr "நாடு"
+
+msgid "Crack Brightness"
+msgstr "விரிசல் பிரகாசம்"
+
+msgid "Crack Depth"
+msgstr "விரிசல் ஆழம்"
+
+msgid "Crack Spacing"
+msgstr "விரிசல் இடைவெளி"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft செயலிகள் இந்த எழுத்துருவைப் பயன்படுத்துவதை நிறுத்தும். இதைப் பயன்படுத்தும் ஆவணங்களில் இதற்குப் பதிலாக வேறு எழுத்துரு காட்டப்படும்."
+
+msgid "Create"
+msgstr "உருவாக்கு"
+
+msgid "Create Clipping Mask"
+msgstr "வெட்டு மறைப்பை உருவாக்கு"
+
+msgid "Crop"
+msgstr "செதுக்கு"
+
+msgid "Cross"
+msgstr "சிலுவை"
+
+msgid "Crosshatch"
+msgstr "குறுக்குக்கோடிடல்"
+
+msgid "Crystallize"
+msgstr "படிகமாக்கு"
+
+msgid "Crystallize…"
+msgstr "படிகமாக்கு…"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Current"
+msgstr "தற்போதைய"
+
+msgid "Current page"
+msgstr "தற்போதைய பக்கம்"
+
+msgid "Current Time"
+msgstr "தற்போதைய நேரம்"
+
+msgid "Curvature"
+msgstr "வளைவுத்தன்மை"
+
+msgid "Curve"
+msgstr "வளைவு"
+
+msgid "Curves"
+msgstr "வளைவுகள்"
+
+msgid "Curves…"
+msgstr "வளைவுகள்…"
+
+msgid "Custom"
+msgstr "தனிப்பயன்"
+
+msgid "Customize…"
+msgstr "தனிப்பயனாக்கு…"
+
+msgid "Cut"
+msgstr "வெட்டு"
+
+msgid "Cyan"
+msgstr "சியான்"
+
+msgid "Dark"
+msgstr "இருண்ட"
+
+msgid "Dark Gray"
+msgstr "அடர் சாம்பல்"
+
+msgid "Dark gray"
+msgstr "அடர் சாம்பல்"
+
+msgid "Dark Strokes"
+msgstr "இருண்ட தீற்றல்கள்"
+
+msgid "Dark Theme"
+msgstr "இருண்ட தீம்"
+
+msgid "Darken"
+msgstr "இருளாக்கு"
+
+msgid "Darkness"
+msgstr "இருள்தன்மை"
+
+msgid "Dashed"
+msgstr "கோடுகளாலான"
+
+msgid "Data"
+msgstr "தரவு"
+
+msgid "Data Sets"
+msgstr "தரவுத் தொகுப்புகள்"
+
+msgid "Date"
+msgstr "தேதி"
+
+msgid "Date and Time"
+msgstr "தேதியும் நேரமும்"
+
+msgid "Date Created"
+msgstr "உருவாக்கிய தேதி"
+
+msgid "Date format"
+msgstr "தேதி வடிவம்"
+
+msgid "Dates"
+msgstr "தேதிகள்"
+
+msgid "De-Interlace"
+msgstr "இடைப்பின்னலை நீக்கு"
+
+msgid "Decrease Font Size"
+msgstr "எழுத்துரு அளவைக் குறை"
+
+msgid "Default"
+msgstr "இயல்புநிலை"
+
+msgid "Delete"
+msgstr "நீக்கு"
+
+msgid "Delete Brush"
+msgstr "தூரிகையை நீக்கு"
+
+msgid "Delete Group"
+msgstr "குழுவை நீக்கு"
+
+msgid "Delete Layer"
+msgstr "அடுக்கை நீக்கு"
+
+msgid "Delete Mask"
+msgstr "மறைப்பை நீக்கு"
+
+msgid "Delete Style"
+msgstr "பாணியை நீக்கு"
+
+msgid "Delete Workspace"
+msgstr "பணியிடத்தை நீக்கு"
+
+msgid "Deleted"
+msgstr "நீக்கப்பட்டது"
+
+msgid "Delete…"
+msgstr "நீக்கு…"
+
+msgid "Depth"
+msgstr "ஆழம்"
+
+msgid "Desaturate"
+msgstr "செறிவைக் குறை"
+
+msgid "Descending"
+msgstr "இறங்குவரிசை"
+
+msgid "Description"
+msgstr "விளக்கம்"
+
+msgid "Description:"
+msgstr "விளக்கம்:"
+
+msgid "Deselect"
+msgstr "தேர்வை நீக்கு"
+
+msgid "Deselect All"
+msgstr "அனைத்தின் தேர்வையும் நீக்கு"
+
+msgid "Destination"
+msgstr "சேருமிடம்"
+
+msgid "Destination:"
+msgstr "சேருமிடம்:"
+
+msgid "Details"
+msgstr "விவரங்கள்"
+
+msgid "Diagonal"
+msgstr "மூலைவிட்டம்"
+
+msgid "Diameter"
+msgstr "விட்டம்"
+
+msgid "Diameter:"
+msgstr "விட்டம்:"
+
+msgid "Diamond"
+msgstr "சாய்சதுரம்"
+
+msgid "Difference"
+msgstr "வேறுபாடு"
+
+msgid "Diffuse Glow"
+msgstr "பரவிய ஒளிர்வு"
+
+msgid "Diffusion"
+msgstr "பரவல்"
+
+msgid "Digits"
+msgstr "இலக்கங்கள்"
+
+msgid "Dimensions"
+msgstr "பரிமாணங்கள்"
+
+msgid "Direct Selection Tool"
+msgstr "நேரடித் தேர்வுக் கருவி"
+
+msgid "Direction"
+msgstr "திசை"
+
+msgid "Direction Balance"
+msgstr "திசைச் சமநிலை"
+
+msgid "Direction:"
+msgstr "திசை:"
+
+msgid "Discard"
+msgstr "நிராகரி"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "Discretionary Ligatures"
+msgstr "விருப்ப இணைப்பெழுத்துகள்"
+
+msgid "Dismiss"
+msgstr "விலக்கு"
+
+msgid "Display"
+msgstr "திரைக்காட்சி"
+
+msgid "Display name"
+msgstr "காட்சிப் பெயர்"
+
+msgid "Distance"
+msgstr "தூரம்"
+
+msgid "Distort"
+msgstr "சிதைவுறுத்து"
+
+msgid "Distortion"
+msgstr "சிதைவு"
+
+msgid "Distribute"
+msgstr "சமமாகப் பகிர்"
+
+msgid "Divide"
+msgstr "வகு"
+
+msgid "Dock Panel"
+msgstr "பலகத்தை நிலைநிறுத்து"
+
+msgid "Document"
+msgstr "ஆவணம்"
+
+msgid "Document Title"
+msgstr "ஆவணத் தலைப்பு"
+
+msgid "Documents"
+msgstr "ஆவணங்கள்"
+
+msgid "Don't Save"
+msgstr "சேமிக்க வேண்டாம்"
+
+msgid "Done"
+msgstr "முடிந்தது"
+
+msgid "Dot"
+msgstr "புள்ளி"
+
+msgid "Dots"
+msgstr "புள்ளிகள்"
+
+msgid "Dotted"
+msgstr "புள்ளிகளாலான"
+
+msgid "Double-click"
+msgstr "இருமுறை சொடுக்கு"
+
+msgid "Down"
+msgstr "கீழ்"
+
+msgid "Download"
+msgstr "பதிவிறக்கு"
+
+#, fuzzy
+msgid "Download canceled."
+msgstr "பதிவிறக்கம் ரத்துசெய்யப்பட்டது."
+
+msgid "Draft"
+msgstr "வரைவு"
+
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
+msgid "Draw"
+msgstr "வரை"
+
+msgid "Drop Shadow"
+msgstr "விழும் நிழல்"
+
+msgid "Drop Shadow…"
+msgstr "விழும் நிழல்…"
+
+msgid "Duplicate"
+msgstr "நகலாக்கு"
+
+msgid "Duplicate Layer"
+msgstr "அடுக்கை நகலாக்கு"
+
+msgid "Duplicate…"
+msgstr "நகலாக்கு…"
+
+msgid "Duplication"
+msgstr "நகலாக்கம்"
+
+msgid "Duration"
+msgstr "கால அளவு"
+
+msgid "Dutch"
+msgstr "டச்சு"
+
+msgid "Dynamic"
+msgstr "இயங்குநிலை"
+
+msgid "Dynamics"
+msgstr "இயக்கவியல்"
+
+msgid "Edge"
+msgstr "விளிம்பு"
+
+msgid "Edge Brightness"
+msgstr "விளிம்புப் பிரகாசம்"
+
+msgid "Edge Intensity"
+msgstr "விளிம்புத் தீவிரம்"
+
+msgid "Edge Only"
+msgstr "விளிம்பு மட்டும்"
+
+msgid "Edge Simplicity"
+msgstr "விளிம்பு எளிமை"
+
+msgid "Edge Thickness"
+msgstr "விளிம்புத் தடிமன்"
+
+msgid "Edge Width"
+msgstr "விளிம்பு அகலம்"
+
+msgid "Edit"
+msgstr "திருத்து"
+
+msgid "Edit Contents"
+msgstr "உள்ளடக்கத்தைத் திருத்து"
+
+msgid "Edit Original"
+msgstr "மூலத்தைத் திருத்து"
+
+msgid "Edit Toolbar"
+msgstr "கருவிப்பட்டியைத் திருத்து"
+
+msgid "Editing"
+msgstr "திருத்துதல்"
+
+msgid "Edit…"
+msgstr "திருத்து…"
+
+msgid "Effect"
+msgstr "விளைவு"
+
+msgid "Effects"
+msgstr "விளைவுகள்"
+
+msgid "Elevation"
+msgstr "உயரக்கோணம்"
+
+msgid "Eliminate"
+msgstr "முற்றிலும் அகற்று"
+
+msgid "Ellipse"
+msgstr "நீள்வட்டம்"
+
+msgid "Ellipse Tool"
+msgstr "நீள்வட்டக் கருவி"
+
+msgid "Ellipsis"
+msgstr "முப்புள்ளி"
+
+msgid "Em Dash"
+msgstr "எம் கோடு"
+
+msgid "Em Space"
+msgstr "எம் இடைவெளி"
+
+msgid "Embed"
+msgstr "உட்பொதி"
+
+msgid "Emboss"
+msgstr "புடைப்புருவாக்கு"
+
+msgid "En Dash"
+msgstr "என் கோடு"
+
+msgid "En Space"
+msgstr "என் இடைவெளி"
+
+msgid "Enable"
+msgstr "செயலாக்கு"
+
+msgid "Endpoint"
+msgstr "முனைப்புள்ளி"
+
+msgid "Enlarged"
+msgstr "பெரிதாக்கப்பட்டது"
+
+msgid "Enter"
+msgstr "பதி"
+
+msgid "Entire Font"
+msgstr "முழு எழுத்துரு"
+
+msgid "Envelope DL"
+msgstr "DL உறை"
+
+msgid "Erase"
+msgstr "அழி"
+
+msgid "Eraser"
+msgstr "அழிப்பான்"
+
+msgid "Eraser Tool"
+msgstr "அழிப்பான் கருவி"
+
+msgid "Error"
+msgstr "பிழை"
+
+msgid "Even Fields"
+msgstr "இரட்டைப் புலங்கள்"
+
+msgid "Even pages only"
+msgstr "இரட்டைப் பக்கங்கள் மட்டும்"
+
+msgid "Exact"
+msgstr "சரியான"
+
+msgid "Example: {sample}"
+msgstr "எடுத்துக்காட்டு: {sample}"
+
+msgid "Exclusion"
+msgstr "விலக்கல்"
+
+msgid "Exit"
+msgstr "வெளியேறு"
+
+msgid "Expand"
+msgstr "விரிவாக்கு"
+
+msgid "Export"
+msgstr "ஏற்றுமதி செய்"
+
+msgid "Export As"
+msgstr "இவ்வாறு ஏற்றுமதி செய்"
+
+msgid "Export As…"
+msgstr "இவ்வாறு ஏற்றுமதி செய்…"
+
+msgid "Export Options"
+msgstr "ஏற்றுமதி விருப்பங்கள்"
+
+msgid "Export PDF"
+msgstr "PDF ஏற்றுமதி செய்"
+
+msgid "Export to"
+msgstr "இதற்கு ஏற்றுமதி செய்"
+
+msgid "Exported to {path}"
+msgstr "{path}-க்கு ஏற்றுமதி செய்யப்பட்டது"
+
+msgid "Exported {path}"
+msgstr "{path} ஏற்றுமதி செய்யப்பட்டது"
+
+msgid "Export…"
+msgstr "ஏற்றுமதி செய்…"
+
+msgid "Exposure"
+msgstr "ஒளிவெளிப்பாடு"
+
+msgid "Expression"
+msgstr "கோவை"
+
+msgid "Extract"
+msgstr "பிரித்தெடு"
+
+msgid "Eyedropper"
+msgstr "நிறமெடுப்பான்"
+
+msgid "Eyedropper Tool"
+msgstr "நிறமெடுப்பான் கருவி"
+
+msgid "Faded Film"
+msgstr "மங்கிய ஃபிலிம்"
+
+msgid "Fast"
+msgstr "வேகமான"
+
+msgid "Favorites"
+msgstr "பிடித்தவை"
+
+msgid "Feather"
+msgstr "இறகு மென்மை"
+
+msgid "Field"
+msgstr "புலம்"
+
+msgid "Field properties"
+msgstr "புலப் பண்புகள்"
+
+msgid "Fields"
+msgstr "புலங்கள்"
+
+msgid "Fields:"
+msgstr "புலங்கள்:"
+
+msgid "File"
+msgstr "கோப்பு"
+
+msgid "File Format"
+msgstr "கோப்பு வடிவம்"
+
+msgid "File Handling"
+msgstr "கோப்புக் கையாளுதல்"
+
+msgid "File Info…"
+msgstr "கோப்புத் தகவல்…"
+
+msgid "File Name"
+msgstr "கோப்புப் பெயர்"
+
+msgid "File Size"
+msgstr "கோப்பு அளவு"
+
+msgid "Files"
+msgstr "கோப்புகள்"
+
+msgid "Fill"
+msgstr "நிரப்பு"
+
+msgid "Fill:"
+msgstr "நிரப்பு:"
+
+msgid "Filter"
+msgstr "வடிகட்டி"
+
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "வடிகட்டிகளால் பட்டியல் சுருங்கியுள்ளது. எல்லா எழுத்துருக்களிலும் தேட அவற்றை அழிக்கவும்."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "வடிகட்டிகள்: {n} இயக்கத்தில்"
+msgstr[1] "வடிகட்டிகள்: {n} இயக்கத்தில்"
+
+msgid "Find"
+msgstr "கண்டறி"
+
+msgid "Find and Replace"
+msgstr "கண்டறிந்து மாற்று"
+
+msgid "Find Next"
+msgstr "அடுத்ததைக் கண்டறி"
+
+msgid "Find:"
+msgstr "கண்டறி:"
+
+msgid "Find…"
+msgstr "கண்டறி…"
+
+msgid "Fine Dots"
+msgstr "நுண்ணிய புள்ளிகள்"
+
+msgid "Finish"
+msgstr "முடி"
+
+msgid "First"
+msgstr "முதல்"
+
+msgid "First commit"
+msgstr "முதல் கமிட்"
+
+msgid "Fit"
+msgstr "பொருத்து"
+
+msgid "Fit in View"
+msgstr "காட்சிக்குள் பொருத்து"
+
+msgid "Fixed"
+msgstr "நிலையான"
+
+msgid "Flash"
+msgstr "மின்ஒளி"
+
+msgid "Flatten"
+msgstr "தட்டையாக்கு"
+
+msgid "Flip"
+msgstr "புரட்டு"
+
+msgid "Flip Horizontal"
+msgstr "கிடைமட்டமாகப் புரட்டு"
+
+msgid "Flip Vertical"
+msgstr "செங்குத்தாகப் புரட்டு"
+
+msgid "Focus"
+msgstr "குவிமையம்"
+
+msgid "Folder"
+msgstr "கோப்புறை"
+
+msgid "Font"
+msgstr "எழுத்துரு"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "{date} தேதியிட்ட எழுத்துருப் பட்டியல்"
+
+msgid "Font Size"
+msgstr "எழுத்துரு அளவு"
+
+msgid "Font size"
+msgstr "எழுத்துரு அளவு"
+
+msgid "Font Size:"
+msgstr "எழுத்துரு அளவு:"
+
+msgid "Font:"
+msgstr "எழுத்துரு:"
+
+msgid "Fonts"
+msgstr "எழுத்துருக்கள்"
+
+msgid "Format"
+msgstr "வடிவமைப்பு"
+
+msgid "Format:"
+msgstr "வடிவமைப்பு:"
+
+msgid "Fractions"
+msgstr "பின்னங்கள்"
+
+msgid "Frame"
+msgstr "சட்டகம்"
+
+msgid "Free"
+msgstr "தடையற்ற"
+
+msgid "Free Transform"
+msgstr "தடையற்ற உருமாற்றம்"
+
+msgid "French"
+msgstr "பிரெஞ்சு"
+
+msgid "Frequency"
+msgstr "அலைவெண்"
+
+msgid "From"
+msgstr "இருந்து"
+
+msgid "Frosted"
+msgstr "உறைந்த கண்ணாடி"
+
+msgid "Full"
+msgstr "முழு"
+
+msgid "Full Screen"
+msgstr "முழுத்திரை"
+
+msgid "Full Screen Mode"
+msgstr "முழுத்திரை முறை"
+
+msgid "Functions"
+msgstr "செயல்பாடுகள்"
+
+msgid "Gamma"
+msgstr "காமா"
+
+msgid "Gamma Correction"
+msgstr "காமா திருத்தம்"
+
+msgid "Gamut Warning"
+msgstr "நிற வரம்பு எச்சரிக்கை"
+
+msgid "Gaussian Blur"
+msgstr "காஸியன் மங்கல்"
+
+msgid "Gaussian Blur…"
+msgstr "காஸியன் மங்கல்…"
+
+msgid "General"
+msgstr "பொது"
+
+msgid "General…"
+msgstr "பொது…"
+
+msgid "Generate"
+msgstr "உருவாக்கு"
+
+msgid "Geometry"
+msgstr "வடிவவியல்"
+
+msgid "German"
+msgstr "ஜெர்மன்"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "Glass"
+msgstr "கண்ணாடி"
+
+msgid "Global"
+msgstr "உலகளாவிய"
+
+msgid "Glow"
+msgstr "ஒளிர்வு"
+
+msgid "Glow Brightness"
+msgstr "ஒளிர்வுப் பிரகாசம்"
+
+msgid "Glow Size"
+msgstr "ஒளிர்வு அளவு"
+
+msgid "Glyphs"
+msgstr "வரியுருக்கள்"
+
+msgid "Good"
+msgstr "நன்று"
+
+msgid "Gradient"
+msgstr "நிறச்சாய்வு"
+
+msgid "Gradient Tool"
+msgstr "நிறச்சாய்வுக் கருவி"
+
+msgid "Gradients"
+msgstr "நிறச்சாய்வுகள்"
+
+msgid "Grain"
+msgstr "தானியம்"
+
+msgid "Grain Type"
+msgstr "தானிய வகை"
+
+msgid "Graininess"
+msgstr "தானியத்தன்மை"
+
+msgid "Grainy Dots"
+msgstr "தானியப் புள்ளிகள்"
+
+msgid "Graphic"
+msgstr "வரைகலை"
+
+msgid "Graphics"
+msgstr "வரைகலைகள்"
+
+msgid "Gray"
+msgstr "சாம்பல்"
+
+msgid "Gray Gamma 2.2"
+msgstr "சாம்பல் காமா 2.2"
+
+msgid "Grayscale"
+msgstr "சாம்பல் நிற அளவு"
+
+msgid "Green"
+msgstr "பச்சை"
+
+msgid "Grid"
+msgstr "கட்டம்"
+
+msgid "Grid Size:"
+msgstr "கட்ட அளவு:"
+
+msgid "Grid view"
+msgstr "கட்டக் காட்சி"
+
+msgid "Gridline every"
+msgstr "ஒவ்வொரு கட்டக்கோடும்"
+
+msgid "Group"
+msgstr "குழுவாக்கு"
+
+msgid "Group with"
+msgstr "இத்துடன் குழுவாக்கு"
+
+msgid "Groups"
+msgstr "குழுக்கள்"
+
+msgid "Grout Width"
+msgstr "சாந்து அகலம்"
+
+msgid "Guides"
+msgstr "வழிகாட்டி கோடுகள்"
+
+msgid "Halftone Pattern"
+msgstr "அரைத்தொனி வடிவமாதிரி"
+
+msgid "Hand"
+msgstr "கை"
+
+msgid "Hand Tool"
+msgstr "கைக் கருவி"
+
+msgid "Hard"
+msgstr "கடினம்"
+
+msgid "Hard Light"
+msgstr "கடுமையான ஒளி"
+
+msgid "Hard Mix"
+msgstr "கடின கலவை"
+
+msgid "Headings"
+msgstr "தலைப்புகள்"
+
+msgid "Heart"
+msgstr "இதயம்"
+
+msgid "Height"
+msgstr "உயரம்"
+
+msgid "Height:"
+msgstr "உயரம்:"
+
+msgid "Help"
+msgstr "உதவி"
+
+msgid "Hexagon"
+msgstr "அறுகோணம்"
+
+msgid "Hidden"
+msgstr "மறைக்கப்பட்டது"
+
+msgid "Hidden text"
+msgstr "மறைக்கப்பட்ட உரை"
+
+msgid "Hide"
+msgstr "மறை"
+
+msgid "Hide All"
+msgstr "அனைத்தையும் மறை"
+
+msgid "Hide Grid"
+msgstr "கட்டத்தை மறை"
+
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "நிறுவப்பட்ட எழுத்துருக்களை மறை"
+
+msgid "Hide Others"
+msgstr "மற்றவற்றை மறை"
+
+msgid "High"
+msgstr "உயர்"
+
+msgid "High Pass"
+msgstr "உயர் கடப்பி"
+
+msgid "High Resolution"
+msgstr "உயர் தெளிவுத்திறன்"
+
+msgid "High resolution"
+msgstr "உயர் தெளிவுத்திறன்"
+
+msgid "Highlight Area"
+msgstr "ஒளிர்பகுதி"
+
+msgid "Highlights"
+msgstr "ஒளிர்பகுதிகள்"
+
+msgid "Hindi"
+msgstr "இந்தி"
+
+msgid "Histogram"
+msgstr "ஹிஸ்டோகிராம்"
+
+msgid "History"
+msgstr "வரலாறு"
+
+msgid "Hollow"
+msgstr "உள்ளீடற்ற"
+
+msgid "Home"
+msgstr "முகப்பு"
+
+msgid "Horizontal"
+msgstr "கிடைமட்டம்"
+
+msgid "Horizontal scale"
+msgstr "கிடைமட்ட அளவீடு"
+
+msgid "Horizontal scroll bar"
+msgstr ""
+
+msgid "Horizontally"
+msgstr "கிடைமட்டமாக"
+
+msgid "Hue"
+msgstr "சாயல்"
+
+msgid "Hue Shift"
+msgstr "சாயல் மாற்றம்"
+
+msgid "Hue/Saturation…"
+msgstr "சாயல்/செறிவு…"
+
+msgid "Hyphenation"
+msgstr "சொல் பிரிப்பு"
+
+msgid "Icon"
+msgstr "படவுரு"
+
+msgid "Ignore"
+msgstr "புறக்கணி"
+
+msgid "Ignore All"
+msgstr "அனைத்தையும் புறக்கணி"
+
+msgid "Image"
+msgstr "படம்"
+
+msgid "Image Size"
+msgstr "பட அளவு"
+
+msgid "Images"
+msgstr "படங்கள்"
+
+msgid "Import"
+msgstr "இறக்குமதி செய்"
+
+msgid "Import…"
+msgstr "இறக்குமதி செய்…"
+
+msgid "In toolbar"
+msgstr ""
+
+msgid "Inches"
+msgstr "அங்குலம்"
+
+msgid "Increase Font Size"
+msgstr "எழுத்துரு அளவை அதிகரி"
+
+msgid "Index"
+msgstr "பொருளடைவு"
+
+msgid "Inflate"
+msgstr "ஊதிப்பெருக்கு"
+
+msgid "Info"
+msgstr "தகவல்"
+
+msgid "Inner Glow…"
+msgstr "உள் ஒளிர்வு…"
+
+msgid "Input:"
+msgstr "உள்ளீடு:"
+
+msgid "Insert"
+msgstr "செருகு"
+
+msgid "Inside"
+msgstr "உள்ளே"
+
+msgid "Inspect Document"
+msgstr "ஆவணத்தை ஆய்வுசெய்"
+
+#, fuzzy
+msgid "Install All"
+msgstr "அனைத்தையும் நிறுவு"
+
+msgid "Install Plug-in"
+msgstr "செருகுநிரலை நிறுவு"
+
+msgid "Install Plug-in…"
+msgstr "செருகுநிரலை நிறுவு…"
+
+msgid "Intensity"
+msgstr "தீவிரம்"
+
+msgid "Interface"
+msgstr "இடைமுகம்"
+
+msgid "Interface Language"
+msgstr "இடைமுக மொழி"
+
+msgid "Interface language"
+msgstr "இடைமுக மொழி"
+
+msgid "Interface Theme"
+msgstr "இடைமுகத் தீம்"
+
+msgid "Interlaced"
+msgstr "இடைப்பின்னலான"
+
+msgid "Interpolation"
+msgstr "இடைச்செருகல்"
+
+msgid "Intersect"
+msgstr "குறுக்கிடு"
+
+msgid "Intersection"
+msgstr "வெட்டுப்பகுதி"
+
+msgid "Invert"
+msgstr "தலைகீழாக்கு"
+
+msgid "Invert Mask"
+msgstr "மறைப்பைத் தலைகீழாக்கு"
+
+msgid "Isolate"
+msgstr "தனிமைப்படுத்து"
+
+msgid "Italian"
+msgstr "இத்தாலியன்"
+
+msgid "Italic"
+msgstr "சாய்வு"
+
+msgid "Japanese"
+msgstr "ஜப்பானியம்"
+
+msgid "Join"
+msgstr "இணை"
+
+msgid "Join our Discord"
+msgstr "எங்கள் Discord-இல் இணையுங்கள்"
+
+msgid "Join the ArtCraft Discord"
+msgstr "ArtCraft Discord-இல் இணையுங்கள்"
+
+msgid "Join the ArtCraft Discord…"
+msgstr "ArtCraft Discord-இல் இணையுங்கள்…"
+
+msgid "Join us on Discord"
+msgstr "Discord-இல் எங்களுடன் இணையுங்கள்"
+
+msgid "just now"
+msgstr "இப்போதுதான்"
+
+msgid "Justification"
+msgstr "இருபுறச் சீரமைப்பு"
+
+msgid "Justify"
+msgstr "இருபுறமும் சீரமை"
+
+msgid "Keep:"
+msgstr "வைத்திரு:"
+
+msgid "Kerning"
+msgstr "எழுத்திடைவெளி"
+
+msgid "Keyboard Shortcuts"
+msgstr "விசைப்பலகை குறுக்குவழிகள்"
+
+msgid "Keyboard Shortcuts…"
+msgstr "விசைப்பலகை குறுக்குவழிகள்…"
+
+msgid "Keywords"
+msgstr "முக்கியச் சொற்கள்"
+
+msgid "Kind"
+msgstr "வகை"
+
+msgid "Korean"
+msgstr "கொரியன்"
+
+msgid "Lab"
+msgstr "Lab"
+
+msgid "Label"
+msgstr "குறியிடு"
+
+msgid "Labels"
+msgstr "குறியீடுகள்"
+
+msgid "Landscape"
+msgstr "நிலத்தோற்றம்"
+
+msgid "Language"
+msgstr "மொழி"
+
+msgid "Language Options"
+msgstr "மொழி விருப்பங்கள்"
+
+msgid "Language:"
+msgstr "மொழி:"
+
+msgid "Large"
+msgstr "பெரிய"
+
+msgid "Lasso"
+msgstr "லாசோ"
+
+msgid "Lasso Tool"
+msgstr "லாசோ கருவி"
+
+msgid "Last"
+msgstr "கடைசி"
+
+msgid "Last commit"
+msgstr "கடைசி கமிட்"
+
+msgid "Later"
+msgstr "பிறகு"
+
+msgid "Layer"
+msgstr "அடுக்கு"
+
+msgid "Layers"
+msgstr "அடுக்குகள்"
+
+msgid "Layout"
+msgstr "அமைப்பு"
+
+msgid "Layout:"
+msgstr "அமைப்பு:"
+
+msgid "Leading"
+msgstr "வரியிடைவெளி"
+
+msgid "Left"
+msgstr "இடது"
+
+msgid "Left Diagonal"
+msgstr "இடது மூலைவிட்டம்"
+
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "நகல்கள் மாறியிருப்பதால் உங்கள் கணினியின் எழுத்துருக் கோப்புறையிலேயே விடப்பட்டவை: {files}"
+
+msgid "Left to Right"
+msgstr "இடமிருந்து வலமாக"
+
+msgid "Left:"
+msgstr "இடது:"
+
+msgid "Legal"
+msgstr "லீகல்"
+
+msgid "Length"
+msgstr "நீளம்"
+
+msgid "Length:"
+msgstr "நீளம்:"
+
+msgid "Lens Flare"
+msgstr "லென்ஸ் ஒளிச்சிதறல்"
+
+msgid "Less"
+msgstr "குறைவு"
+
+msgid "Letter"
+msgstr "லெட்டர்"
+
+msgid "Level"
+msgstr "மட்டம்"
+
+msgid "Level 1"
+msgstr "மட்டம் 1"
+
+msgid "Level 2"
+msgstr "மட்டம் 2"
+
+msgid "Level 3"
+msgstr "மட்டம் 3"
+
+msgid "Level 4"
+msgstr "மட்டம் 4"
+
+msgid "Levels"
+msgstr "மட்டங்கள்"
+
+msgid "Levels…"
+msgstr "மட்டங்கள்…"
+
+msgid "Libraries"
+msgstr "திரட்டுகள்"
+
+msgid "Library"
+msgstr "திரட்டு"
+
+#, fuzzy
+msgid "License text"
+msgstr "உரிம உரை"
+
+msgid "Light"
+msgstr "வெளிர்"
+
+msgid "Light Blue"
+msgstr "வெளிர் நீலம்"
+
+msgid "Light Direction"
+msgstr "ஒளியின் திசை"
+
+msgid "Light Gray"
+msgstr "வெளிர் சாம்பல்"
+
+msgid "Light gray"
+msgstr "வெளிர் சாம்பல்"
+
+msgid "Light Intensity"
+msgstr "ஒளித் தீவிரம்"
+
+msgid "Light Theme"
+msgstr "வெளிர் தீம்"
+
+msgid "Light Type"
+msgstr "ஒளி வகை"
+
+msgid "Lighten"
+msgstr "வெளிராக்கு"
+
+msgid "Lighter Color"
+msgstr "வெளிர் நிறம்"
+
+msgid "Lighting"
+msgstr "ஒளியமைப்பு"
+
+msgid "Lighting Effects"
+msgstr "ஒளியமைப்பு விளைவுகள்"
+
+msgid "Lightness"
+msgstr "வெளிர்த்தன்மை"
+
+msgid "Line"
+msgstr "கோடு"
+
+msgid "Line delta"
+msgstr "வரி வேறுபாடு"
+
+msgid "Line spacing"
+msgstr "வரியிடைவெளி"
+
+msgid "Linear"
+msgstr "நேரியல்"
+
+msgid "Linear Burn"
+msgstr "நேரியல் எரிப்பு"
+
+msgid "Linear Gradient"
+msgstr "நேரியல் நிறச்சாய்வு"
+
+msgid "Linear Light"
+msgstr "நேரியல் ஒளி"
+
+msgid "Lines"
+msgstr "கோடுகள்"
+
+msgid "Lines +/−"
+msgstr "வரிகள் +/−"
+
+msgid "Lines added"
+msgstr "சேர்க்கப்பட்ட வரிகள்"
+
+msgid "Lines deleted"
+msgstr "நீக்கப்பட்ட வரிகள்"
+
+msgid "Link"
+msgstr "இணைப்பு"
+
+msgid "Links"
+msgstr "இணைப்புகள்"
+
+msgid "List"
+msgstr "பட்டியல்"
+
+msgid "List View"
+msgstr "பட்டியல் காட்சி"
+
+msgid "List view"
+msgstr "பட்டியல் காட்சி"
+
+msgid "Location"
+msgstr "இடம்"
+
+msgid "Location:"
+msgstr "இடம்:"
+
+msgid "Lock"
+msgstr "நிலைநிறுத்து"
+
+msgid "Lock Guides"
+msgstr "வழிகாட்டி கோடுகளை நிலைநிறுத்து"
+
+msgid "Lock Slices"
+msgstr "துண்டுகளை நிலைநிறுத்து"
+
+msgid "Locked"
+msgstr "நிலைநிறுத்தப்பட்டது"
+
+msgid "Long Lines"
+msgstr "நீண்ட கோடுகள்"
+
+msgid "Long Strokes"
+msgstr "நீண்ட தீற்றல்கள்"
+
+msgid "Low"
+msgstr "குறைந்த"
+
+msgid "lowercase"
+msgstr "சிறிய எழுத்துகள்"
+
+msgid "Luminance"
+msgstr "பிரகாசத்திறன்"
+
+msgid "Luminosity"
+msgstr "ஒளிர்மை"
+
+msgid "Magenta"
+msgstr "மெஜந்தா"
+
+msgid "Magic Wand Tool"
+msgstr "மந்திரக்கோல் கருவி"
+
+msgid "Magnification"
+msgstr "பெரிதாக்கம்"
+
+msgid "Margins"
+msgstr "ஓரங்கள்"
+
+msgid "Mask"
+msgstr "மறைப்பு"
+
+msgid "Masks"
+msgstr "மறைப்புகள்"
+
+msgid "Matte"
+msgstr "மேட்"
+
+msgid "Maximize"
+msgstr "முழுமையாக்கு"
+
+msgid "Maximum"
+msgstr "அதிகபட்சம்"
+
+msgid "Measure"
+msgstr "அளவிடு"
+
+msgid "Median"
+msgstr "இடைநிலை"
+
+msgid "Medium"
+msgstr "நடுத்தர"
+
+msgid "Medium Dots"
+msgstr "நடுத்தரப் புள்ளிகள்"
+
+msgid "Medium Gray"
+msgstr "நடுத்தர சாம்பல்"
+
+msgid "Medium Lines"
+msgstr "நடுத்தரக் கோடுகள்"
+
+msgid "Merge"
+msgstr "ஒன்றிணை"
+
+msgid "Merge Cells"
+msgstr "கலங்களை ஒன்றிணை"
+
+msgid "Merge Layers"
+msgstr "அடுக்குகளை ஒன்றிணை"
+
+msgid "Merged PRs"
+msgstr "ஒன்றிணைக்கப்பட்ட PR-கள்"
+
+msgid "Mesh"
+msgstr "வலைப்பின்னல்"
+
+msgid "Message:"
+msgstr "செய்தி:"
+
+msgid "Metadata"
+msgstr "மீத்தரவு"
+
+msgid "Method"
+msgstr "முறை"
+
+msgid "Method:"
+msgstr "முறை:"
+
+msgid "Mezzotint"
+msgstr "மெசோடின்ட்"
+
+msgid "Mezzotint…"
+msgstr "மெசோடின்ட்…"
+
+msgid "Middle"
+msgstr "நடு"
+
+msgid "Midpoint"
+msgstr "நடுப்புள்ளி"
+
+msgid "Midtones"
+msgstr "இடைத்தொனிகள்"
+
+msgid "Millimeters"
+msgstr "மில்லிமீட்டர்"
+
+msgid "Minimize"
+msgstr "சுருக்கிவை"
+
+msgid "Minimum"
+msgstr "குறைந்தபட்சம்"
+
+msgid "Mirror"
+msgstr "கண்ணாடிப் பிம்பம்"
+
+msgid "Missing"
+msgstr "காணவில்லை"
+
+msgid "Mobile"
+msgstr "கைப்பேசி"
+
+msgid "Mode"
+msgstr "முறை"
+
+msgid "Mode:"
+msgstr "முறை:"
+
+msgid "Model"
+msgstr "மாதிரி"
+
+msgid "Models"
+msgstr "மாதிரிகள்"
+
+msgid "Modern"
+msgstr "நவீன"
+
+msgid "Modified"
+msgstr "மாற்றப்பட்டது"
+
+msgid "Modify"
+msgstr "திருத்தியமை"
+
+msgid "Monitor RGB"
+msgstr "மானிட்டர் RGB"
+
+msgid "Mono"
+msgstr "ஒற்றை"
+
+msgid "Monochrome"
+msgstr "ஒற்றைநிறம்"
+
+msgid "More"
+msgstr "மேலும்"
+
+#, fuzzy
+msgid "More Install All options"
+msgstr "“அனைத்தையும் நிறுவு” என்பதன் மேலும் விருப்பங்கள்"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "{family} எழுத்துருவுக்கான மேலும் விருப்பங்கள்"
+
+msgid "Mosaic"
+msgstr "மொசைக்"
+
+msgid "Mosaic Tiles"
+msgstr "மொசைக் ஓடுகள்"
+
+msgid "Motion"
+msgstr "இயக்கம்"
+
+msgid "Move"
+msgstr "நகர்த்து"
+
+msgid "Move Down"
+msgstr "கீழே நகர்த்து"
+
+msgid "Move Panel"
+msgstr "பலகத்தை நகர்த்து"
+
+msgid "Move Up"
+msgstr "மேலே நகர்த்து"
+
+msgid "Multiply"
+msgstr "பெருக்கு"
+
+msgid "Name"
+msgstr "பெயர்"
+
+msgid "Name (A–Z)"
+msgstr "பெயர் (அ–ஔ)"
+
+msgid "Name:"
+msgstr "பெயர்:"
+
+msgid "Navigation"
+msgstr "வழிசெலுத்தல்"
+
+msgid "Navigator"
+msgstr "வழிசெலுத்தி"
+
+msgid "Neon Glow"
+msgstr "நியான் ஒளிர்வு"
+
+msgid "Never"
+msgstr "ஒருபோதும் வேண்டாம்"
+
+msgid "New"
+msgstr "புதிய"
+
+msgid "New Document"
+msgstr "புதிய ஆவணம்"
+
+msgid "New document"
+msgstr "புதிய ஆவணம்"
+
+msgid "New from Template"
+msgstr "வார்ப்புருவிலிருந்து புதியது"
+
+msgid "New Group"
+msgstr "புதிய குழு"
+
+msgid "New Guide"
+msgstr "புதிய வழிகாட்டி கோடு"
+
+msgid "New Layer"
+msgstr "புதிய அடுக்கு"
+
+msgid "New Layer…"
+msgstr "புதிய அடுக்கு…"
+
+msgid "New Style…"
+msgstr "புதிய பாணி…"
+
+msgid "New Swatch…"
+msgstr "புதிய வண்ண மாதிரி…"
+
+msgid "New Window"
+msgstr "புதிய சாளரம்"
+
+msgid "New Workspace"
+msgstr "புதிய பணியிடம்"
+
+msgid "New Workspace…"
+msgstr "புதிய பணியிடம்…"
+
+msgid "New…"
+msgstr "புதியது…"
+
+msgid "Next"
+msgstr "அடுத்து"
+
+msgid "Next Appearance Mode"
+msgstr "அடுத்த தோற்ற முறை"
+
+msgid "Next Change"
+msgstr "அடுத்த மாற்றம்"
+
+msgid "Next Page"
+msgstr "அடுத்த பக்கம்"
+
+msgid "Next page"
+msgstr "அடுத்த பக்கம்"
+
+msgid "No"
+msgstr "இல்லை"
+
+msgid "No Color"
+msgstr "நிறம் இல்லை"
+
+msgid "No Dither"
+msgstr "டித்தரிங் இல்லை"
+
+msgid "No Document"
+msgstr "ஆவணம் இல்லை"
+
+msgid "No document"
+msgstr "ஆவணம் இல்லை"
+
+msgid "No document open"
+msgstr "திறந்த ஆவணம் எதுவுமில்லை"
+
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "“{text}” உடன் எந்த எழுத்துருவும் பொருந்தவில்லை"
+
+msgid "No limit"
+msgstr "வரம்பு இல்லை"
+
+msgid "No matches."
+msgstr "பொருத்தங்கள் இல்லை."
+
+msgid "No matching commands"
+msgstr "பொருந்தும் கட்டளைகள் இல்லை"
+
+msgid "No recent files"
+msgstr "சமீபத்திய கோப்புகள் இல்லை"
+
+msgid "No results"
+msgstr "முடிவுகள் இல்லை"
+
+msgid "No Selection"
+msgstr "தேர்வு இல்லை"
+
+msgid "No selection"
+msgstr "தேர்வு இல்லை"
+
+msgid "Noise"
+msgstr "இரைச்சல்"
+
+msgid "Nonbreaking Space"
+msgstr "பிரியாத இடைவெளி"
+
+msgid "None"
+msgstr "எதுவுமில்லை"
+
+msgid "Normal"
+msgstr "இயல்பான"
+
+msgid "Not available"
+msgstr "கிடைக்கவில்லை"
+
+msgid "NTSC Colors"
+msgstr "NTSC நிறங்கள்"
+
+msgid "Number"
+msgstr "எண்"
+
+msgid "Object"
+msgstr "பொருள்"
+
+msgid "Octagon"
+msgstr "எண்கோணம்"
+
+msgid "Odd Fields"
+msgstr "ஒற்றைப் புலங்கள்"
+
+msgid "Odd pages only"
+msgstr "ஒற்றைப் பக்கங்கள் மட்டும்"
+
+msgid "Off"
+msgstr "முடக்கம்"
+
+msgid "Offline"
+msgstr "ஆஃப்லைன்"
+
+msgid "Offset"
+msgstr "இடப்பெயர்ச்சி"
+
+msgid "Offset:"
+msgstr "இடப்பெயர்ச்சி:"
+
+msgid "OK"
+msgstr "சரி"
+
+msgid "Omit"
+msgstr "தவிர்"
+
+msgid "On"
+msgstr "இயக்கம்"
+
+msgid "Only Web Colors"
+msgstr "இணைய நிறங்கள் மட்டும்"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "இந்த மாற்றத்தை நீங்கள் மட்டுமே, உங்கள் சொந்தச் சொடுக்கு அல்லது விசை அழுத்தத்தால் செய்ய முடியும். தானியக்க நிரலால் செய்ய முடியாது."
+
+msgid "Opacity"
+msgstr "ஒளிபுகாமை"
+
+msgid "Opacity:"
+msgstr "ஒளிபுகாமை:"
+
+msgid "Open"
+msgstr "திற"
+
+msgid "Open link"
+msgstr "இணைப்பைத் திற"
+
+msgid "Open Recent"
+msgstr "சமீபத்தியவற்றைத் திற"
+
+msgid "OpenType"
+msgstr "OpenType"
+
+msgid "Open…"
+msgstr "திற…"
+
+msgid "Optimized"
+msgstr "மேம்படுத்தப்பட்டது"
+
+msgid "Options"
+msgstr "விருப்பங்கள்"
+
+msgid "Options…"
+msgstr "விருப்பங்கள்…"
+
+msgid "Orange"
+msgstr "ஆரஞ்சு"
+
+msgid "Ordinals"
+msgstr "வரிசை எண்கள்"
+
+msgid "Orientation"
+msgstr "திசையமைவு"
+
+msgid "Orientation:"
+msgstr "திசையமைவு:"
+
+msgid "Original"
+msgstr "மூலம்"
+
+msgid "Other"
+msgstr "மற்றவை"
+
+msgid "Outer Glow…"
+msgstr "வெளி ஒளிர்வு…"
+
+msgid "Outline"
+msgstr "புறவரி"
+
+msgid "Output"
+msgstr "வெளியீடு"
+
+msgid "Output:"
+msgstr "வெளியீடு:"
+
+msgid "Outside"
+msgstr "வெளியே"
+
+msgid "Oval"
+msgstr "முட்டைவடிவம்"
+
+msgid "Overlap:"
+msgstr "மேற்பொருந்தல்:"
+
+msgid "Overlay"
+msgstr "மேலடுக்கு"
+
+msgid "Package…"
+msgstr "தொகுப்பாக்கு…"
+
+msgid "Page"
+msgstr "பக்கம்"
+
+msgid "Page {page} of {pages}"
+msgstr "பக்கம் {page} / {pages}"
+
+msgid "Pages"
+msgstr "பக்கங்கள்"
+
+msgid "Painting"
+msgstr "ஓவியம்"
+
+msgid "Panel"
+msgstr "பலகம்"
+
+msgid "Panel menu"
+msgstr "பலக மெனு"
+
+msgid "Panel Options…"
+msgstr "பலக விருப்பங்கள்…"
+
+msgid "Panels"
+msgstr "பலகங்கள்"
+
+msgid "Paper"
+msgstr "காகிதம்"
+
+msgid "Paragraph"
+msgstr "பத்தி"
+
+msgid "Paragraph Styles"
+msgstr "பத்திப் பாணிகள்"
+
+msgid "Password"
+msgstr "கடவுச்சொல்"
+
+msgid "Paste"
+msgstr "ஒட்டு"
+
+msgid "Paste Special"
+msgstr "சிறப்பாக ஒட்டு"
+
+msgid "Patchwork"
+msgstr "ஒட்டுவேலை"
+
+msgid "Path"
+msgstr "பாதை"
+
+msgid "Path:"
+msgstr "பாதை:"
+
+msgid "Paths"
+msgstr "பாதைகள்"
+
+msgid "Pattern"
+msgstr "வடிவமாதிரி"
+
+msgid "Pattern Type"
+msgstr "வடிவமாதிரி வகை"
+
+msgid "Pause"
+msgstr "இடைநிறுத்து"
+
+msgid "Pen"
+msgstr "பேனா"
+
+msgid "Pen Tool"
+msgstr "பேனா கருவி"
+
+msgid "Pencil"
+msgstr "பென்சில்"
+
+msgid "Pencil Tool"
+msgstr "பென்சில் கருவி"
+
+msgid "Pentagon"
+msgstr "ஐங்கோணம்"
+
+msgid "Percent"
+msgstr "சதவீதம்"
+
+msgid "Percentage"
+msgstr "சதவீதம்"
+
+msgid "Performance"
+msgstr "செயல்திறன்"
+
+msgid "Perimeter"
+msgstr "சுற்றளவு"
+
+msgid "Perspective"
+msgstr "முன்னோக்கு"
+
+msgid "Photo"
+msgstr "புகைப்படம்"
+
+msgid "Photocopy"
+msgstr "நகலச்சு"
+
+msgid "Picas"
+msgstr "பைகாக்கள்"
+
+msgid "Pin Light"
+msgstr "பின் ஒளி"
+
+msgid "Pink"
+msgstr "இளஞ்சிவப்பு"
+
+msgid "Pixel"
+msgstr "பிக்சல்"
+
+msgid "Pixelate"
+msgstr "பிக்சலாக்கு"
+
+msgid "Pixels"
+msgstr "பிக்சல்கள்"
+
+msgid "Play"
+msgstr "இயக்கு"
+
+msgid "Plug-ins"
+msgstr "செருகுநிரல்கள்"
+
+msgid "Point"
+msgstr "புள்ளி"
+
+msgid "Pointillize"
+msgstr "புள்ளியோவியமாக்கு"
+
+msgid "Pointillize…"
+msgstr "புள்ளியோவியமாக்கு…"
+
+msgid "Points"
+msgstr "புள்ளிகள்"
+
+msgid "Polygon"
+msgstr "பலகோணம்"
+
+msgid "Polygon Tool"
+msgstr "பலகோணக் கருவி"
+
+msgid "Polyline"
+msgstr "பல்கோடு"
+
+msgid "Portrait"
+msgstr "உருவத்தோற்றம்"
+
+msgid "Portuguese"
+msgstr "போர்ச்சுகீசியம்"
+
+msgid "Position"
+msgstr "நிலை"
+
+msgid "Position:"
+msgstr "நிலை:"
+
+msgid "Postcard"
+msgstr "அஞ்சல் அட்டை"
+
+msgid "Poster"
+msgstr "சுவரொட்டி"
+
+msgid "Poster Edges"
+msgstr "சுவரொட்டி விளிம்புகள்"
+
+msgid "Posterization"
+msgstr "சுவரொட்டியாக்கம்"
+
+msgid "Posterize"
+msgstr "சுவரொட்டியாக்கு"
+
+msgid "Preferences"
+msgstr "விருப்பத்தேர்வுகள்"
+
+msgid "Preferences…"
+msgstr "விருப்பத்தேர்வுகள்…"
+
+msgid "Prefix"
+msgstr "முன்னொட்டு"
+
+msgid "Preserve"
+msgstr "தக்கவை"
+
+msgid "Preserve Luminosity"
+msgstr "ஒளிர்மையைத் தக்கவை"
+
+msgid "Preset"
+msgstr "முன்னமைவு"
+
+msgid "Preset Manager"
+msgstr "முன்னமைவு மேலாளர்"
+
+msgid "Preset:"
+msgstr "முன்னமைவு:"
+
+msgid "Presets"
+msgstr "முன்னமைவுகள்"
+
+msgid "Presets:"
+msgstr "முன்னமைவுகள்:"
+
+msgid "Press keys…"
+msgstr "விசைகளை அழுத்தவும்…"
+
+msgid "Pressure"
+msgstr "அழுத்தம்"
+
+msgid "Preview"
+msgstr "முன்னோட்டம்"
+
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "{family} முன்காட்சி கிடைக்கவில்லை"
+
+msgid "Previous"
+msgstr "முந்தைய"
+
+msgid "Previous Change"
+msgstr "முந்தைய மாற்றம்"
+
+msgid "Previous Page"
+msgstr "முந்தைய பக்கம்"
+
+msgid "Previous page"
+msgstr "முந்தைய பக்கம்"
+
+msgid "Print"
+msgstr "அச்சிடு"
+
+msgid "Printer"
+msgstr "அச்சுப்பொறி"
+
+msgid "Printer:"
+msgstr "அச்சுப்பொறி:"
+
+msgid "Printing"
+msgstr "அச்சிடல்"
+
+msgid "Print…"
+msgstr "அச்சிடு…"
+
+msgid "Profile"
+msgstr "சுயவிவரம்"
+
+msgid "Progressive"
+msgstr "படிப்படியான"
+
+msgid "Proof Setup"
+msgstr "நிறச்சரிபார்ப்பு அமைவு"
+
+msgid "Properties"
+msgstr "பண்புகள்"
+
+msgid "Protect"
+msgstr "பாதுகாத்திடு"
+
+msgid "PRs"
+msgstr "PR-கள்"
+
+msgid "Public Domain"
+msgstr "பொதுக் களம்"
+
+msgid "Punctuation"
+msgstr "நிறுத்தற்குறிகள்"
+
+msgid "Purple"
+msgstr "ஊதா"
+
+msgid "Pyramid"
+msgstr "பிரமிடு"
+
+msgid "Quality"
+msgstr "தரம்"
+
+msgid "Quick Actions"
+msgstr "விரைவுச் செயல்கள்"
+
+msgid "Radial"
+msgstr "ஆரவடிவம்"
+
+msgid "Radial Blur"
+msgstr "ஆர மங்கல்"
+
+msgid "Radial Blur…"
+msgstr "ஆர மங்கல்…"
+
+msgid "Radial Gradient"
+msgstr "ஆர நிறச்சாய்வு"
+
+msgid "Radius"
+msgstr "ஆரம்"
+
+msgid "Radius:"
+msgstr "ஆரம்:"
+
+msgid "Random"
+msgstr "சீரற்ற"
+
+msgid "Range"
+msgstr "வீச்சு"
+
+msgid "Range:"
+msgstr "வீச்சு:"
+
+msgid "Rasterize"
+msgstr "ராஸ்டராக்கு"
+
+msgid "Ratio"
+msgstr "விகிதம்"
+
+msgid "Rays"
+msgstr "கதிர்கள்"
+
+msgid "Ready"
+msgstr "தயார்"
+
+msgid "Real name"
+msgstr "உண்மையான பெயர்"
+
+msgid "Recent"
+msgstr "சமீபத்தியவை"
+
+msgid "Recent Colors"
+msgstr "சமீபத்திய நிறங்கள்"
+
+msgid "Recent Files"
+msgstr "சமீபத்திய கோப்புகள்"
+
+msgid "Recover"
+msgstr "மீட்டெடு"
+
+msgid "Rectangle"
+msgstr "செவ்வகம்"
+
+msgid "Rectangle Tool"
+msgstr "செவ்வகக் கருவி"
+
+msgid "Rectangular"
+msgstr "செவ்வக வடிவம்"
+
+msgid "Red"
+msgstr "சிவப்பு"
+
+msgid "Redo"
+msgstr "மீண்டும் செய்"
+
+msgid "Reduce Noise"
+msgstr "இரைச்சலைக் குறை"
+
+msgid "Refine"
+msgstr "செம்மைப்படுத்து"
+
+msgid "Reflected"
+msgstr "எதிரொளித்த"
+
+msgid "Refresh"
+msgstr "மீள்புதுப்பி"
+
+msgid "Regular"
+msgstr "வழக்கமான"
+
+msgid "Relative"
+msgstr "சார்புநிலை"
+
+msgid "Relative Colorimetric"
+msgstr "சார்புநிலை நிற அளவியல்"
+
+msgid "Relaxed"
+msgstr "தளர்வான"
+
+msgid "Relief"
+msgstr "புடைப்புச்சிற்பம்"
+
+msgid "Reload"
+msgstr "மீண்டும் ஏற்று"
+
+msgid "Remove"
+msgstr "அகற்று"
+
+msgid "Remove Background"
+msgstr "பின்னணியை அகற்று"
+
+msgid "Remove from favorites"
+msgstr "பிடித்தவற்றிலிருந்து அகற்று"
+
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "{family} எழுத்துருவை அகற்றவா?"
+
+msgid "Rename"
+msgstr "பெயர்மாற்று"
+
+msgid "Rename Group…"
+msgstr "குழுவின் பெயரை மாற்று…"
+
+msgid "Rename Style"
+msgstr "பாணியின் பெயரை மாற்று"
+
+msgid "Rename…"
+msgstr "பெயர்மாற்று…"
+
+msgid "Repeat"
+msgstr "திரும்பச் செய்"
+
+msgid "Replace"
+msgstr "மாற்று"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "{family} எழுத்துருவை மாற்றவா?"
+
+msgid "Replace:"
+msgstr "மாற்று:"
+
+msgid "Reply"
+msgstr "பதிலளி"
+
+msgid "Report"
+msgstr "அறிக்கை"
+
+msgid "Report an Issue…"
+msgstr "சிக்கலைப் புகாரளி…"
+
+msgid "Reselect"
+msgstr "மீண்டும் தேர்ந்தெடு"
+
+msgid "Reset"
+msgstr "மீட்டமை"
+
+msgid "Reset Preferences"
+msgstr "விருப்பத்தேர்வுகளை மீட்டமை"
+
+msgid "Reset Zero Point"
+msgstr ""
+
+msgid "Reset…"
+msgstr "மீட்டமை…"
+
+msgid "Resize panel window"
+msgstr "பலக சாளர அளவை மாற்று"
+
+msgid "Resize panels"
+msgstr "பலகங்களின் அளவை மாற்று"
+
+msgid "Resize views"
+msgstr ""
+
+msgid "Resolution"
+msgstr "தெளிவுத்திறன்"
+
+msgid "Resolution:"
+msgstr "தெளிவுத்திறன்:"
+
+msgid "Restore"
+msgstr "மீளமை"
+
+msgid "Result"
+msgstr "முடிவு"
+
+msgid "Resume"
+msgstr "மீண்டும் தொடங்கு"
+
+msgid "Reveal in Finder"
+msgstr "Finder-இல் காட்டு"
+
+msgid "Reverse"
+msgstr "எதிர்மாற்று"
+
+msgid "Reverse the order"
+msgstr "வரிசையை எதிர்மாற்று"
+
+msgid "Revert"
+msgstr "முந்தைய நிலைக்குத் திரும்பு"
+
+msgid "Review"
+msgstr "மதிப்பாய்வு செய்"
+
+msgid "RGB"
+msgstr "RGB"
+
+msgid "RGB Color"
+msgstr "RGB நிறம்"
+
+msgid "RGB:"
+msgstr "RGB:"
+
+msgid "Right"
+msgstr "வலது"
+
+msgid "Right Diagonal"
+msgstr "வலது மூலைவிட்டம்"
+
+msgid "Right:"
+msgstr "வலது:"
+
+msgid "Rotate"
+msgstr "சுழற்று"
+
+msgid "Rotate:"
+msgstr "சுழற்று:"
+
+msgid "Rotation"
+msgstr "சுழற்சி"
+
+msgid "Rotation:"
+msgstr "சுழற்சி:"
+
+msgid "Rounded Rectangle"
+msgstr "வட்டமூலைச் செவ்வகம்"
+
+msgid "Roundness"
+msgstr "வட்டத்தன்மை"
+
+msgid "Roundness:"
+msgstr "வட்டத்தன்மை:"
+
+msgid "Rows"
+msgstr "வரிசைகள்"
+
+msgid "Ruler"
+msgstr "அளவுகோல்"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
+
+msgid "Rulers"
+msgstr "அளவுகோல்கள்"
+
+msgid "Rulers & Grids"
+msgstr "அளவுகோல்களும் கட்டங்களும்"
+
+msgid "Russian"
+msgstr "ரஷ்யன்"
+
+#, fuzzy
+msgid "Same name installed"
+msgstr "இதே பெயரில் எழுத்துரு நிறுவப்பட்டுள்ளது"
+
+msgid "Sample Size"
+msgstr "மாதிரி அளவு"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "மீண்டும் இணைந்ததும் மாதிரிகள் ஏற்றப்படும்."
+
+msgid "Sandstone"
+msgstr "மணற்பாறை"
+
+msgid "Saturation"
+msgstr "செறிவு"
+
+msgid "Save"
+msgstr "சேமி"
+
+msgid "Save a Copy"
+msgstr "நகலைச் சேமி"
+
+msgid "Save a Copy…"
+msgstr "நகலைச் சேமி…"
+
+msgid "Save As"
+msgstr "இவ்வாறு சேமி"
+
+msgid "Save as PDF"
+msgstr "PDF ஆகச் சேமி"
+
+msgid "Save as Template"
+msgstr "வார்ப்புருவாகச் சேமி"
+
+msgid "Save as Template…"
+msgstr "வார்ப்புருவாகச் சேமி…"
+
+msgid "Save As…"
+msgstr "இவ்வாறு சேமி…"
+
+msgid "Save Preset…"
+msgstr "முன்னமைவைச் சேமி…"
+
+msgid "Save Selection"
+msgstr "தேர்வைச் சேமி"
+
+msgid "Save Selection…"
+msgstr "தேர்வைச் சேமி…"
+
+msgid "Saved"
+msgstr "சேமிக்கப்பட்டது"
+
+msgid "Save…"
+msgstr "சேமி…"
+
+msgid "Scale"
+msgstr "அளவு விகிதம்"
+
+msgid "Scale:"
+msgstr "அளவு விகிதம்:"
+
+msgid "Scaling"
+msgstr "அளவுமாற்றம்"
+
+msgid "Scratch Disks"
+msgstr "தற்காலிக வட்டுகள்"
+
+msgid "Scratch Disks…"
+msgstr "தற்காலிக வட்டுகள்…"
+
+msgid "Screen"
+msgstr "திரை"
+
+msgid "Screen Mode"
+msgstr "திரை முறை"
+
+msgid "Scripts"
+msgstr "ஸ்கிரிப்ட்கள்"
+
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
+msgid "Search"
+msgstr "தேடு"
+
+msgid "Search Tools"
+msgstr ""
+
+msgid "Security"
+msgstr "பாதுகாப்பு"
+
+msgid "Segments"
+msgstr "பகுதிகள்"
+
+msgid "Select"
+msgstr "தேர்ந்தெடு"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "பாணிகளைப் பார்க்க ஓர் எழுத்துருவைத் தேர்ந்தெடுக்கவும்."
+
+msgid "Select All"
+msgstr "அனைத்தையும் தேர்ந்தெடு"
+
+msgid "Select Objects"
+msgstr "பொருள்களைத் தேர்ந்தெடு"
+
+msgid "Select:"
+msgstr "தேர்ந்தெடு:"
+
+msgid "Selected pages"
+msgstr "தேர்ந்தெடுத்த பக்கங்கள்"
+
+msgid "Selection"
+msgstr "தேர்வு"
+
+msgid "Selection Tool"
+msgstr "தேர்வுக் கருவி"
+
+msgid "Selective"
+msgstr "தேர்வுசார்"
+
+msgid "Send Backward"
+msgstr "பின்னே அனுப்பு"
+
+msgid "Send to Back"
+msgstr "பின்னணிக்கு அனுப்பு"
+
+msgid "Sensitivity"
+msgstr "உணர்திறன்"
+
+msgid "Sent to {printer}"
+msgstr "{printer}-க்கு அனுப்பப்பட்டது"
+
+msgid "Services"
+msgstr "சேவைகள்"
+
+msgid "Set"
+msgstr "அமை"
+
+msgid "Set as Default"
+msgstr "இயல்புநிலையாக அமை"
+
+msgid "Set:"
+msgstr "தொகுப்பு:"
+
+msgid "Settings"
+msgstr "அமைப்புகள்"
+
+msgid "Settings:"
+msgstr "அமைப்புகள்:"
+
+msgid "Settings…"
+msgstr "அமைப்புகள்…"
+
+msgid "Shadow"
+msgstr "நிழல்"
+
+msgid "Shadows"
+msgstr "நிழல்கள்"
+
+msgid "Shape"
+msgstr "வடிவம்"
+
+msgid "Shape Effects"
+msgstr "வடிவ விளைவுகள்"
+
+msgid "Shape:"
+msgstr "வடிவம்:"
+
+msgid "Shapes"
+msgstr "வடிவங்கள்"
+
+msgid "Share"
+msgstr "பகிர்"
+
+msgid "Sharpen"
+msgstr "கூர்மையாக்கு"
+
+msgid "Sharpness"
+msgstr "கூர்மை"
+
+msgid "Shift"
+msgstr "நகர்த்து"
+
+msgid "Short Lines"
+msgstr "குறுகிய கோடுகள்"
+
+msgid "Short Strokes"
+msgstr "குறுகிய தீற்றல்கள்"
+
+msgid "Shortcut"
+msgstr "குறுக்குவழி"
+
+msgid "Shortcuts"
+msgstr "குறுக்குவழிகள்"
+
+msgid "Show"
+msgstr "காட்டு"
+
+msgid "Show All"
+msgstr "அனைத்தையும் காட்டு"
+
+msgid "Show Grid"
+msgstr "கட்டத்தைக் காட்டு"
+
+msgid "Show Guides"
+msgstr "வழிகாட்டி கோடுகளை காட்டு"
+
+msgid "Show in Folder"
+msgstr "கோப்புறையில் காட்டு"
+
+#, fuzzy
+msgid "Show Installed"
+msgstr "நிறுவப்பட்டவற்றைக் காட்டு"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "உரிம உரையைக் காட்டு"
+
+msgid "Show Mask"
+msgstr "மறைப்பைக் காட்டு"
+
+msgid "Show Mesh"
+msgstr "வலைப்பின்னலைக் காட்டு"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "சட்ட அறிவிப்பைக் காட்டு"
+
+msgid "Show Rulers"
+msgstr "அளவுகோல்களைக் காட்டு"
+
+msgid "Show rulers"
+msgstr "அளவுகோல்களைக் காட்டு"
+
+msgid "Show Tool Tips"
+msgstr "கருவிக்குறிப்புகளைக் காட்டு"
+
+msgid "Show:"
+msgstr "காட்டு:"
+
+msgid "Sides:"
+msgstr "பக்கங்கள்:"
+
+msgid "Simplify"
+msgstr "எளிமையாக்கு"
+
+msgid "Size"
+msgstr "அளவு"
+
+msgid "Size:"
+msgstr "அளவு:"
+
+msgid "Sketch"
+msgstr "கோட்டோவியமாக்கு"
+
+msgid "Skew"
+msgstr "சாய்வுத்திரிபு"
+
+msgid "Slice"
+msgstr "துண்டு"
+
+msgid "Slice Options"
+msgstr "துண்டு விருப்பங்கள்"
+
+msgid "Slice Options…"
+msgstr "துண்டு விருப்பங்கள்…"
+
+msgid "Slice Tool"
+msgstr "துண்டுக் கருவி"
+
+msgid "Slices"
+msgstr "துண்டுகள்"
+
+msgid "Small"
+msgstr "சிறிய"
+
+msgid "Small Caps"
+msgstr "சிறு பெரிய எழுத்துகள்"
+
+msgid "Smart Blur"
+msgstr "திறன்மிகு மங்கல்"
+
+msgid "Smart Blur…"
+msgstr "திறன்மிகு மங்கல்…"
+
+msgid "Smart Guides"
+msgstr "திறன்மிகு வழிகாட்டி கோடுகள்"
+
+msgid "Smart quotes"
+msgstr "திறன்மிகு மேற்கோள்குறிகள்"
+
+msgid "Smoothness"
+msgstr "மென்மை"
+
+msgid "Snap to Grid"
+msgstr "கட்டத்துடன் பொருத்து"
+
+msgid "Soft"
+msgstr "மென்மையான"
+
+msgid "Soft Light"
+msgstr "மென்மையான ஒளி"
+
+msgid "Soften"
+msgstr "மென்மையாக்கு"
+
+msgid "Softness"
+msgstr "மென்மைத்தன்மை"
+
+msgid "Solarize"
+msgstr "சோலரைஸ்"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "சில பாணிகள் உங்கள் கணினியின் எழுத்துருக் கோப்புறைக்கு இன்னும் நகலெடுக்கப்படவில்லை"
+
+msgid "Sort"
+msgstr "வரிசைப்படுத்து"
+
+msgid "Sort by"
+msgstr "இதன்படி வரிசைப்படுத்து"
+
+msgid "Source"
+msgstr "மூலம்"
+
+msgid "Source code on GitHub"
+msgstr "GitHub-இல் மூலநிரல்"
+
+msgid "Spaces"
+msgstr "இடைவெளிகள்"
+
+msgid "Spacing"
+msgstr "இடைவெளி"
+
+msgid "Spacing:"
+msgstr "இடைவெளி:"
+
+msgid "Spanish"
+msgstr "ஸ்பானிஷ்"
+
+msgid "Spatter"
+msgstr "சிதறல்"
+
+msgid "Special"
+msgstr "சிறப்பு"
+
+msgid "Speckle"
+msgstr "புள்ளிச்சிதறல்"
+
+msgid "Speed"
+msgstr "வேகம்"
+
+msgid "Spelling"
+msgstr "எழுத்துக்கூட்டல்"
+
+msgid "Spherize"
+msgstr "கோளமாக்கு"
+
+msgid "Split"
+msgstr "பிரி"
+
+msgid "Spot Color"
+msgstr "தனி நிறம்"
+
+msgid "Spray Radius"
+msgstr "தெளிப்பு ஆரம்"
+
+msgid "Square"
+msgstr "சதுரம்"
+
+msgid "Square Size"
+msgstr "சதுர அளவு"
+
+msgid "sRGB IEC61966-2.1"
+msgstr "sRGB IEC61966-2.1"
+
+msgid "Stacked"
+msgstr "அடுக்கப்பட்ட"
+
+msgid "Stained Glass"
+msgstr "வண்ணக் கண்ணாடி"
+
+msgid "Stamp"
+msgstr "முத்திரை"
+
+msgid "Standard"
+msgstr "நிலையான"
+
+msgid "Standard Ligatures"
+msgstr "நிலையான இணைப்பெழுத்துகள்"
+
+msgid "Star"
+msgstr "நட்சத்திரம்"
+
+msgid "Start at:"
+msgstr "தொடங்கும் இடம்:"
+
+msgid "Statistics"
+msgstr "புள்ளிவிவரங்கள்"
+
+msgid "Status"
+msgstr "நிலைமை"
+
+msgid "Status Bar"
+msgstr "நிலைப்பட்டி"
+
+msgid "Stippled"
+msgstr "புள்ளியிடப்பட்ட"
+
+msgid "Stop"
+msgstr "நிறுத்து"
+
+msgid "Strength"
+msgstr "வலிமை"
+
+msgid "Stretch"
+msgstr "நீட்டு"
+
+msgid "Strikethrough"
+msgstr "குறுக்குக்கோடு"
+
+msgid "Stroke"
+msgstr "தீற்று"
+
+msgid "Stroke Color"
+msgstr "தீற்று நிறம்"
+
+msgid "Stroke Length"
+msgstr "தீற்று நீளம்"
+
+msgid "Stroke Options"
+msgstr "தீற்று விருப்பங்கள்"
+
+msgid "Stroke:"
+msgstr "தீற்று:"
+
+msgid "Studio"
+msgstr "ஸ்டூடியோ"
+
+msgid "Style"
+msgstr "பாணி"
+
+msgid "Style:"
+msgstr "பாணி:"
+
+msgid "Styles"
+msgstr "பாணிகள்"
+
+msgid "Stylize"
+msgstr "பாணியூட்டு"
+
+msgid "Subdivisions"
+msgstr "உட்பிரிவுகள்"
+
+msgid "Subject"
+msgstr "விஷயம்"
+
+msgid "Subscript"
+msgstr "கீழெழுத்து"
+
+msgid "Subset"
+msgstr "உட்தொகுப்பு"
+
+msgid "Subtitle"
+msgstr "துணைத்தலைப்பு"
+
+msgid "Subtract"
+msgstr "கழி"
+
+msgid "Sumi-e"
+msgstr "சுமி-இ"
+
+msgid "Summary"
+msgstr "சுருக்கவுரை"
+
+msgid "Superscript"
+msgstr "மேலெழுத்து"
+
+msgid "Swatches"
+msgstr "வண்ண மாதிரிகள்"
+
+msgid "Symbol"
+msgstr "குறியீடு"
+
+msgid "Symbols"
+msgstr "குறியீடுகள்"
+
+msgid "Sync with system"
+msgstr "கணினியுடன் ஒத்திசை"
+
+msgid "System"
+msgstr "கணினி"
+
+msgid "Tab"
+msgstr "தத்தல்"
+
+msgid "Table"
+msgstr "அட்டவணை"
+
+msgid "Table style"
+msgstr "அட்டவணைப் பாணி"
+
+msgid "Tables"
+msgstr "அட்டவணைகள்"
+
+msgid "Tabloid"
+msgstr "டேப்ளாய்டு"
+
+msgid "Tabs"
+msgstr "டேப்கள்"
+
+msgid "Taper"
+msgstr "குறுகலாக்கு"
+
+msgid "Target"
+msgstr "இலக்கு"
+
+msgid "Target:"
+msgstr "இலக்கு:"
+
+msgid "Temperature"
+msgstr "வெப்பநிலை"
+
+msgid "Templates"
+msgstr "வார்ப்புருக்கள்"
+
+msgid "Text"
+msgstr "உரை"
+
+msgid "Text color"
+msgstr "உரை நிறம்"
+
+msgid "Text:"
+msgstr "உரை:"
+
+msgid "Texture"
+msgstr "இழையமைப்பு"
+
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "வழங்கப்பட்ட எழுத்துருப் பட்டியல் தற்போதைய பட்டியலைவிடப் பழையது, எனவே அது பயன்படுத்தப்படவில்லை."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "உங்கள் கணினியின் எழுத்துருக் கோப்புறையில் {families} எழுத்துருக்களைப் புதுப்பிக்க இயலவில்லை. காரணத்தை அறிய ஒரு குடும்பத்தைத் திறக்கவும்."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "இந்தக் கணினியில் உள்ள பட்டியல் சேதமடைந்துள்ளது. நீங்கள் நிறுவிய எழுத்துருக்கள் தொடர்ந்து இயங்கும்."
+
+msgid "The passwords don't match."
+msgstr "கடவுச்சொற்கள் பொருந்தவில்லை."
+
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "இந்தப் பெயர் கொண்ட {source} குடும்பம் நிறுவப்பட்டுள்ளது. “நிறுவு” அதை மாற்ற வாய்ப்பளிக்கும்."
+
+msgid "Theme"
+msgstr "தோற்றம்"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "அகற்றுவதற்கு எழுத்துருக் கோப்புகள் எதுவும் இல்லை."
+
+msgid "Thickness"
+msgstr "தடிமன்"
+
+msgid "This document has no bookmarks."
+msgstr "இந்த ஆவணத்தில் புத்தகக்குறிகள் இல்லை."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "இந்தக் குடும்பம் நீங்கள் சேர்த்த மூலத்திலிருந்து ({url}) வருகிறது. அதன் எழுத்துருக்களையோ அவற்றின் உரிமங்களையோ Craft மதிப்பாய்வு செய்வதில்லை."
+
+msgid "Threshold"
+msgstr "வாசல்மதிப்பு"
+
+msgid "Thumbnails"
+msgstr "சிறுபடங்கள்"
+
+msgid "Tile"
+msgstr "ஓடு"
+
+msgid "Tile Size"
+msgstr "ஓட்டின் அளவு"
+
+msgid "Tilt"
+msgstr "சரிவு"
+
+msgid "Time"
+msgstr "நேரம்"
+
+msgid "Timecode"
+msgstr "நேரக்குறியீடு"
+
+msgid "Timeline"
+msgstr "காலவரிசை"
+
+msgid "Tint"
+msgstr "சாயமூட்டல்"
+
+msgid "Tint Color"
+msgstr "சாயமூட்டும் நிறம்"
+
+msgid "Title"
+msgstr "தலைப்பு"
+
+msgid "To"
+msgstr "வரை"
+
+msgid "Tolerance"
+msgstr "தாங்குதிறன்"
+
+msgid "Tolerance:"
+msgstr "தாங்குதிறன்:"
+
+msgid "Tool"
+msgstr "கருவி"
+
+msgid "Toolbars"
+msgstr "கருவிப்பட்டிகள்"
+
+msgid "Tools"
+msgstr "கருவிகள்"
+
+msgid "Top"
+msgstr "மேல்"
+
+msgid "Top Left"
+msgstr "மேல் இடது"
+
+msgid "Top Right"
+msgstr "மேல் வலது"
+
+msgid "Top:"
+msgstr "மேல்:"
+
+msgid "Total"
+msgstr "மொத்தம்"
+
+msgid "Total:"
+msgstr "மொத்தம்:"
+
+msgid "Tracking"
+msgstr "எழுத்துவரிசை இடைவெளி"
+
+msgid "Transform"
+msgstr "உருமாற்று"
+
+msgid "Translate"
+msgstr "மொழிபெயர்"
+
+msgid "Transparency"
+msgstr "வெளிப்படைத்தன்மை"
+
+msgid "Transparent"
+msgstr "வெளிப்படையான"
+
+msgid "Trap…"
+msgstr "பிணை…"
+
+msgid "Triangle"
+msgstr "முக்கோணம்"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "{family} எழுத்துருவுக்கு மீண்டும் முயல்"
+
+msgid "Turbulent"
+msgstr "கொந்தளிப்பான"
+
+msgid "Twirl"
+msgstr "சுழல்"
+
+msgid "Twist"
+msgstr "முறுக்கு"
+
+msgid "Type"
+msgstr "வகை"
+
+msgid "Type Tool"
+msgstr "உரைக் கருவி"
+
+msgid "Type:"
+msgstr "வகை:"
+
+msgid "Typewriter"
+msgstr "தட்டச்சுப்பொறி"
+
+msgid "Type…"
+msgstr "வகை…"
+
+msgid "Typing"
+msgstr "தட்டச்சு"
+
+msgid "Underline"
+msgstr "அடிக்கோடு"
+
+msgid "Undo"
+msgstr "செயல்தவிர்"
+
+msgid "Undo {action}"
+msgstr "செயல்தவிர்: {action}"
+
+msgid "Ungroup"
+msgstr "குழுவைப் பிரி"
+
+msgid "Uniform"
+msgstr "சீரான"
+
+msgid "Union"
+msgstr "ஒன்றிணைப்பு"
+
+msgid "Units"
+msgstr "அலகுகள்"
+
+msgid "Unknown"
+msgstr "தெரியாதது"
+
+msgid "Unlock"
+msgstr "விடுவி"
+
+msgid "Unsaved changes"
+msgstr "சேமிக்காத மாற்றங்கள்"
+
+msgid "Unsharp Mask"
+msgstr "அன்ஷார்ப் மறைப்பு"
+
+msgid "Untitled"
+msgstr "தலைப்பிடாதது"
+
+msgid "Up"
+msgstr "மேல்"
+
+msgid "Update"
+msgstr "புதுப்பி"
+
+msgid "Updates"
+msgstr "புதுப்பிப்புகள்"
+
+msgid "UPPERCASE"
+msgstr "பெரிய எழுத்துகள்"
+
+msgid "Use Default"
+msgstr "இயல்புநிலையைப் பயன்படுத்து"
+
+msgid "User"
+msgstr "பயனர்"
+
+msgid "Username"
+msgstr "பயனர்பெயர்"
+
+msgid "Value"
+msgstr "மதிப்பு"
+
+msgid "Value:"
+msgstr "மதிப்பு:"
+
+msgid "Variables"
+msgstr "மாறிகள்"
+
+msgid "Version"
+msgstr "பதிப்பு"
+
+msgid "Version {version}"
+msgstr "பதிப்பு {version}"
+
+msgid "Vertical"
+msgstr "செங்குத்து"
+
+msgid "Vertical Alignment"
+msgstr "செங்குத்துச் சீரமைப்பு"
+
+msgid "Vertical scroll bar"
+msgstr ""
+
+msgid "Vertical Type Tool"
+msgstr "செங்குத்து உரைக் கருவி"
+
+msgid "Vertically"
+msgstr "செங்குத்தாக"
+
+msgid "Very High"
+msgstr "மிக உயர்"
+
+msgid "Vibrance"
+msgstr "நிறத்துடிப்பு"
+
+msgid "Video"
+msgstr "காணொளி"
+
+msgid "View"
+msgstr "பார்வை"
+
+msgid "Violet"
+msgstr "வயலட்"
+
+msgid "Visibility"
+msgstr "தெரிநிலை"
+
+msgid "Vivid Light"
+msgstr "துடிப்பான ஒளி"
+
+msgid "Voice"
+msgstr "குரல்"
+
+msgid "W:"
+msgstr "அ:"
+
+msgid "Warning"
+msgstr "எச்சரிக்கை"
+
+msgid "Warnings"
+msgstr "எச்சரிக்கைகள்"
+
+msgid "Warp"
+msgstr "வளைத்திரி"
+
+msgid "Watermark"
+msgstr "நீர்க்குறி"
+
+msgid "Wave"
+msgstr "அலை"
+
+msgid "Wave…"
+msgstr "அலை…"
+
+msgid "Web"
+msgstr "இணையம்"
+
+msgid "Website"
+msgstr "இணையதளம்"
+
+msgid "Weight"
+msgstr "எடை"
+
+msgid "Wet"
+msgstr "ஈரமான"
+
+msgid "White"
+msgstr "வெள்ளை"
+
+msgid "White Intensity"
+msgstr "வெள்ளைத் தீவிரம்"
+
+msgid "White Is High"
+msgstr "வெள்ளை உயர்வானது"
+
+msgid "Whites"
+msgstr "வெள்ளைகள்"
+
+msgid "Width"
+msgstr "அகலம்"
+
+msgid "Width and Height"
+msgstr "அகலமும் உயரமும்"
+
+msgid "Width:"
+msgstr "அகலம்:"
+
+msgid "Window"
+msgstr "சாளரம்"
+
+msgid "Windows"
+msgstr "Windows"
+
+msgid "Words"
+msgstr "சொற்கள்"
+
+msgid "Working CMYK"
+msgstr "செயல்பாட்டு CMYK"
+
+msgid "Workspace"
+msgstr "பணியிடம்"
+
+msgid "Workspaces"
+msgstr "பணியிடங்கள்"
+
+msgid "X"
+msgstr "X"
+
+msgid "Y"
+msgstr "Y"
+
+msgid "Yellow"
+msgstr "மஞ்சள்"
+
+msgid "Yes"
+msgstr "ஆம்"
+
+msgid "yesterday"
+msgstr "நேற்று"
+
+#, fuzzy
+msgid "You're offline"
+msgstr "இணைய இணைப்பு இல்லை"
+
+msgid "Your changes will be lost if you don't save them."
+msgstr "சேமிக்காவிட்டால் உங்கள் மாற்றங்கள் இழக்கப்படும்."
+
+msgid "Zoom"
+msgstr "பெரிதாக்கம்"
+
+msgid "Zoom In"
+msgstr "பெரிதாக்கு"
+
+msgid "Zoom in"
+msgstr "பெரிதாக்கு"
+
+msgid "Zoom Out"
+msgstr "சிறிதாக்கு"
+
+msgid "Zoom out"
+msgstr "சிறிதாக்கு"
+
+msgid "Zoom Tool"
+msgstr "பெரிதாக்கும் கருவி"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} எழுத்துருவை நிறுவ முடியாது"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "{family} எழுத்துருவை அகற்ற இயலவில்லை: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{installed} மூலத்திலிருந்து {family} நிறுவப்படுகிறது. அது முடிந்ததும், அதை {source} பதிப்பால் மாற்றலாம்."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} ஏற்கனவே {installed} மூலத்திலிருந்து நிறுவப்பட்டுள்ளது. அதை {source} பதிப்பால் மாற்றவா?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} நிறுவப்பட்டது."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "நீங்கள் சேர்த்த மூலமான {source} இன் சேவையகம் {host} இலிருந்து வரும் {family} எழுத்துருவின் அளவு {size}. உங்கள் பதில் எல்லா ArtCraft செயலிகளுக்கும் பொருந்தும்."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{source} மூலத்திலிருந்து வரும் {family} எழுத்துருவின் அளவு {size}. உங்கள் பதில் எல்லா ArtCraft செயலிகளுக்கும் பொருந்தும்."
+
+msgctxt "unit"
+msgid "{n} B"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} பைட்"
+msgstr[1] "{n} பைட்டுகள்"
+
+msgctxt "@plural"
+msgid "{n} commit"
+msgid_plural "{n} commits"
+msgstr[0] "{n} கமிட்"
+msgstr[1] "{n} கமிட்கள்"
+
+msgid "{n} files"
+msgstr "{n} கோப்புகள்"
+
+msgctxt "unit"
+msgid "{n} GB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} GiB"
+msgstr ""
+
+msgid "{n} h ago"
+msgstr "{n} மணி முன்"
+
+msgctxt "@plural"
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} உருப்படி"
+msgstr[1] "{n} உருப்படிகள்"
+
+msgctxt "unit"
+msgid "{n} KB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} KiB"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} Layer"
+msgid_plural "{n} Layers"
+msgstr[0] "{n} அடுக்கு"
+msgstr[1] "{n} அடுக்குகள்"
+
+msgctxt "unit"
+msgid "{n} MB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} MiB"
+msgstr ""
+
+msgid "{n} min ago"
+msgstr "{n} நிமிடம் முன்"
+
+msgctxt "@plural"
+msgid "{n} step"
+msgid_plural "{n} steps"
+msgstr[0] "{n} படி"
+msgstr[1] "{n} படிகள்"
+
+msgctxt "unit"
+msgid "{n} TB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} TiB"
+msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "குடும்பங்கள்: {total} இல் {shown}"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {size} இல் {percent}%"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
+
+msgid "−Bin"
+msgstr "−Bin"
+
+msgid "● Recording"
+msgstr "● பதிவு செய்கிறது"

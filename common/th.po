@@ -1,0 +1,4124 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: craft-i18n common\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=(0);\n"
+
+msgid "% of all commits"
+msgstr "% ของคอมมิตทั้งหมด"
+
+msgid "(Custom)"
+msgstr "(กำหนดเอง)"
+
+msgid "(none)"
+msgstr "(ไม่มี)"
+
+msgid "1 file"
+msgstr "1 ไฟล์"
+
+msgid "16 bit"
+msgstr "16 บิต"
+
+msgid "24 bit"
+msgstr ""
+
+msgid "24 bits/pixel"
+msgstr "24 บิต/พิกเซล"
+
+msgid "32 bit"
+msgstr ""
+
+msgid "32 bits/pixel"
+msgstr "32 บิต/พิกเซล"
+
+msgid "8 bit"
+msgstr "8 บิต"
+
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr ""
+
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr ""
+
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr ""
+
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr ""
+
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr ""
+
+msgid "A newer font list needs an app update."
+msgstr ""
+
+msgid "About"
+msgstr "เกี่ยวกับ"
+
+msgid "Absolute"
+msgstr "สัมบูรณ์"
+
+msgid "Absolute Colorimetric"
+msgstr "วัดสีแบบสัมบูรณ์"
+
+msgid "Accented Edges"
+msgstr "เน้นขอบ"
+
+msgid "Accessibility"
+msgstr "การช่วยการเข้าถึง"
+
+msgid "Accurate"
+msgstr "แม่นยำ"
+
+msgid "Actions"
+msgstr "การทำงาน"
+
+msgid "Activate Panel"
+msgstr "เปิดใช้งานแผง"
+
+msgid "Active"
+msgstr "ใช้งานอยู่"
+
+msgid "Actual Size"
+msgstr "ขนาดจริง"
+
+msgid "Adaptive"
+msgstr "ปรับตามภาพ"
+
+msgid "Add"
+msgstr "เพิ่ม"
+
+msgid "Add a comment"
+msgstr "เพิ่มความคิดเห็น"
+
+msgid "Add Guide"
+msgstr "เพิ่มเส้นนำ"
+
+msgid "Add to Dictionary"
+msgstr "เพิ่มลงในพจนานุกรม"
+
+msgid "Add to favorites"
+msgstr "เพิ่มในรายการโปรด"
+
+msgid "Add to Swatches"
+msgstr "เพิ่มลงในแถบสี"
+
+msgid "Adjust"
+msgstr "ปรับ"
+
+msgid "Adjustments"
+msgstr "การปรับแต่ง"
+
+msgid "Advanced"
+msgstr "ขั้นสูง"
+
+msgid "Align"
+msgstr "จัดแนว"
+
+msgid "Align center"
+msgstr "จัดกึ่งกลาง"
+
+msgid "Align Left"
+msgstr "จัดชิดซ้าย"
+
+msgid "Align left"
+msgstr "จัดชิดซ้าย"
+
+msgid "Align Right"
+msgstr "จัดชิดขวา"
+
+msgid "Align right"
+msgstr "จัดชิดขวา"
+
+msgid "Align Text"
+msgstr "จัดแนวข้อความ"
+
+msgid "Align to Selection"
+msgstr "จัดแนวตามส่วนที่เลือก"
+
+msgid "Alignment"
+msgstr "การจัดแนว"
+
+msgid "Alignment:"
+msgstr "การจัดแนว:"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgid "All Caps"
+msgstr "ตัวพิมพ์ใหญ่ทั้งหมด"
+
+msgid "All Categories"
+msgstr "ทุกหมวดหมู่"
+
+msgid "All files"
+msgstr "ไฟล์ทั้งหมด"
+
+msgid "All Layers"
+msgstr "เลเยอร์ทั้งหมด"
+
+msgid "All pages"
+msgstr "ทุกหน้า"
+
+msgid "All Slices"
+msgstr "ทุกชิ้นส่วน"
+
+msgid "Allow Downloads"
+msgstr ""
+
+msgid "Allow font downloads?"
+msgstr ""
+
+msgid "Alpha"
+msgstr "อัลฟา"
+
+msgid "Alt"
+msgstr ""
+
+msgid "Always"
+msgstr "เสมอ"
+
+msgid "Amount"
+msgstr "ปริมาณ"
+
+msgid "Amount:"
+msgstr "ปริมาณ:"
+
+msgid "Angle"
+msgstr "มุม"
+
+msgid "Angle:"
+msgstr "มุม:"
+
+msgid "Angular"
+msgstr "เชิงมุม"
+
+msgid "Animation"
+msgstr "ภาพเคลื่อนไหว"
+
+msgid "Animation effects"
+msgstr "เอฟเฟกต์ภาพเคลื่อนไหว"
+
+msgid "Answer the question about downloads first."
+msgstr ""
+
+msgid "Anti-Alias"
+msgstr "ลบรอยหยัก"
+
+msgid "Anti-alias"
+msgstr "ลบรอยหยัก"
+
+msgid "Any"
+msgstr "ใดก็ได้"
+
+msgid "Appearance"
+msgstr "ลักษณะที่ปรากฏ"
+
+msgctxt "theme"
+msgid "Appearance"
+msgstr "ลักษณะที่ปรากฏ"
+
+msgid "Appearance Settings…"
+msgstr "การตั้งค่าลักษณะที่ปรากฏ…"
+
+msgid "Application"
+msgstr "แอปพลิเคชัน"
+
+msgid "Apply"
+msgstr "นำไปใช้"
+
+msgid "Apply Character Style"
+msgstr "ใช้รูปแบบอักขระ"
+
+msgid "Apply Data Set"
+msgstr "ใช้ชุดข้อมูล"
+
+msgid "Apply to:"
+msgstr "ใช้กับ:"
+
+msgid "Apply {family}"
+msgstr ""
+
+msgid "Apply {style}"
+msgstr ""
+
+msgid "Arc"
+msgstr "โค้ง"
+
+msgid "Area"
+msgstr "พื้นที่"
+
+msgid "Arrange"
+msgstr "จัดเรียง"
+
+msgid "Arrow"
+msgstr "ลูกศร"
+
+msgid "Arrows"
+msgstr "ลูกศร"
+
+msgid "Artboard"
+msgstr "อาร์ตบอร์ด"
+
+msgid "Artboards"
+msgstr "อาร์ตบอร์ด"
+
+msgid "ArtCraft"
+msgstr ""
+
+msgid "ArtCraft Website"
+msgstr "เว็บไซต์ ArtCraft"
+
+msgid "ArtCraft website"
+msgstr "เว็บไซต์ ArtCraft"
+
+msgid "Artistic"
+msgstr "ศิลปะ"
+
+msgid "Ascending"
+msgstr "จากน้อยไปมาก"
+
+msgid "Aspect Ratio"
+msgstr "อัตราส่วนภาพ"
+
+msgid "Assign"
+msgstr "กำหนด"
+
+msgid "Assign Profile…"
+msgstr "กำหนดโปรไฟล์…"
+
+msgid "Audio"
+msgstr "เสียง"
+
+msgid "Author"
+msgstr "ผู้เขียน"
+
+msgid "Author:"
+msgstr "ผู้เขียน:"
+
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgid "Auto ({percent}%)"
+msgstr "อัตโนมัติ ({percent}%)"
+
+msgid "Auto Color"
+msgstr "สีอัตโนมัติ"
+
+msgid "Automate"
+msgstr "ทำงานอัตโนมัติ"
+
+msgid "Automatic"
+msgstr "อัตโนมัติ"
+
+msgid "Automatically"
+msgstr "อัตโนมัติ"
+
+msgid "AutoSave"
+msgstr "บันทึกอัตโนมัติ"
+
+msgid "Available"
+msgstr "พร้อมใช้งาน"
+
+msgid "Average"
+msgstr "เฉลี่ย"
+
+msgid "Background"
+msgstr "พื้นหลัง"
+
+msgid "Background Color"
+msgstr "สีพื้นหลัง"
+
+msgid "Background Contents"
+msgstr "เนื้อหาพื้นหลัง"
+
+msgid "Backspace"
+msgstr ""
+
+msgid "Balance"
+msgstr "สมดุล"
+
+msgid "Bar"
+msgstr "แถบ"
+
+msgid "Baseline"
+msgstr "เส้นฐาน"
+
+msgid "Baseline Shift"
+msgstr "เลื่อนเส้นฐาน"
+
+msgid "Basic"
+msgstr "พื้นฐาน"
+
+msgid "Basic Latin"
+msgstr "ละตินพื้นฐาน"
+
+msgid "Batch"
+msgstr "ชุดงาน"
+
+msgid "Batch…"
+msgstr "ประมวลผลเป็นชุด…"
+
+msgid "Bend:"
+msgstr "ความโค้ง:"
+
+msgid "Bicubic"
+msgstr "ไบคิวบิก"
+
+msgid "Binary assets added"
+msgstr "ไฟล์ไบนารีที่เพิ่ม"
+
+msgid "Binary assets removed"
+msgstr "ไฟล์ไบนารีที่เอาออก"
+
+msgid "Bitmap"
+msgstr "บิตแมป"
+
+msgid "Black"
+msgstr "ดำ"
+
+msgid "Black & White"
+msgstr "ขาวดำ"
+
+msgid "Black and white"
+msgstr "ขาวดำ"
+
+msgid "Black Intensity"
+msgstr "ความเข้มของสีดำ"
+
+msgid "Blacks"
+msgstr "ส่วนดำ"
+
+msgid "Blend Mode"
+msgstr "โหมดผสม"
+
+msgid "Blending Mode"
+msgstr "โหมดการผสม"
+
+msgid "Block"
+msgstr "บล็อก"
+
+msgid "Blocks"
+msgstr "บล็อก"
+
+msgid "Blue"
+msgstr "น้ำเงิน"
+
+msgid "Blur"
+msgstr "เบลอ"
+
+msgid "Blur Angle"
+msgstr "มุมการเบลอ"
+
+msgid "Bold"
+msgstr "ตัวหนา"
+
+msgid "Border"
+msgstr ""
+
+msgid "Border Thickness"
+msgstr ""
+
+msgid "Borders"
+msgstr "เส้นขอบ"
+
+msgid "Both"
+msgstr "ทั้งคู่"
+
+msgid "Both sides"
+msgstr "ทั้งสองด้าน"
+
+msgid "Bottom"
+msgstr "ล่าง"
+
+msgid "Bottom Left"
+msgstr "ล่างซ้าย"
+
+msgid "Bottom Right"
+msgstr "ล่างขวา"
+
+msgid "Bottom:"
+msgstr "ล่าง:"
+
+msgid "Break Link"
+msgstr "ยกเลิกการเชื่อมโยง"
+
+msgid "Brick"
+msgstr ""
+
+msgid "Brightness"
+msgstr "ความสว่าง"
+
+msgid "Bring Forward"
+msgstr "นำมาข้างหน้า"
+
+msgid "Bring to Front"
+msgstr "นำไปไว้หน้าสุด"
+
+msgid "Brown"
+msgstr "น้ำตาล"
+
+msgid "Browse"
+msgstr ""
+
+msgid "Browse…"
+msgstr "เรียกดู…"
+
+msgid "Brush Size"
+msgstr ""
+
+msgid "Brush Strokes"
+msgstr "รอยพู่กัน"
+
+msgid "Brushes"
+msgstr "พู่กัน"
+
+msgid "Bulge"
+msgstr "โป่ง"
+
+msgid "Bullet"
+msgstr "สัญลักษณ์หัวข้อย่อย"
+
+msgid "Burlap"
+msgstr ""
+
+msgid "Calculate"
+msgstr "คำนวณ"
+
+msgid "Can't open the font list"
+msgstr ""
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Cancel the download"
+msgstr ""
+
+msgid "Cancel the download of {family}"
+msgstr ""
+
+msgid "Cancel the download of {style}"
+msgstr ""
+
+msgid "Canvas"
+msgstr "ผืนผ้าใบ"
+
+msgid "Caption"
+msgstr "คำบรรยายภาพ"
+
+msgid "Cascade"
+msgstr "เรียงซ้อน"
+
+msgid "Case Sensitive"
+msgstr "ตรงตามตัวพิมพ์เล็ก/ใหญ่"
+
+msgid "Category"
+msgstr ""
+
+msgid "Category:"
+msgstr "หมวดหมู่:"
+
+msgid "Cell Size"
+msgstr "ขนาดเซลล์"
+
+msgid "Center"
+msgstr "กึ่งกลาง"
+
+msgid "Center X"
+msgstr "จุดกึ่งกลาง X"
+
+msgid "Center Y"
+msgstr "จุดกึ่งกลาง Y"
+
+msgid "Centered"
+msgstr "กึ่งกลาง"
+
+msgid "Centimeters"
+msgstr "เซนติเมตร"
+
+msgid "Chamfer"
+msgstr "ลบมุม"
+
+msgid "Change"
+msgstr "เปลี่ยน"
+
+msgid "Change All"
+msgstr "เปลี่ยนทั้งหมด"
+
+msgid "Change Case"
+msgstr "เปลี่ยนตัวพิมพ์"
+
+msgid "Change Panel Layout"
+msgstr "เปลี่ยนเค้าโครงแผง"
+
+msgid "Channel"
+msgstr "ช่องสี"
+
+msgid "Channel Mixer"
+msgstr "ตัวผสมช่องสี"
+
+msgid "Channels"
+msgstr "ช่องสี"
+
+msgid "Character"
+msgstr "อักขระ"
+
+msgid "Character Styles"
+msgstr "รูปแบบอักขระ"
+
+msgid "Characters"
+msgstr "ตัวอักษร"
+
+msgid "Check for Updates"
+msgstr "ตรวจหาการอัปเดต"
+
+msgid "Check for updates"
+msgstr "ตรวจหาการอัปเดต"
+
+msgid "Check Spelling…"
+msgstr "ตรวจการสะกด…"
+
+msgid "Checkerboard"
+msgstr "ตารางหมากรุก"
+
+msgid "Choose…"
+msgstr "เลือก…"
+
+msgid "Circle"
+msgstr "วงกลม"
+
+msgid "City"
+msgstr "เมือง"
+
+msgid "Clarity"
+msgstr "ความคมชัด"
+
+msgid "Classic"
+msgstr "คลาสสิก"
+
+msgid "Clear"
+msgstr "ล้าง"
+
+msgid "Clear All"
+msgstr "ล้างทั้งหมด"
+
+msgid "Clear Guides"
+msgstr "ล้างเส้นนำ"
+
+msgid "Clear History"
+msgstr "ล้างประวัติ"
+
+msgid "Clear Recent Files"
+msgstr "ล้างรายการไฟล์ล่าสุด"
+
+msgid "Clipboard"
+msgstr "คลิปบอร์ด"
+
+msgid "Clipping Mask"
+msgstr "มาสก์ตัดขอบ"
+
+msgid "Clone"
+msgstr ""
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "Close (Esc)"
+msgstr "ปิด (Esc)"
+
+msgid "Close All"
+msgstr "ปิดทั้งหมด"
+
+msgid "Close Panel"
+msgstr "ปิดแผง"
+
+msgid "Cmd"
+msgstr ""
+
+msgid "CMYK Color"
+msgstr "สี CMYK"
+
+msgid "CMYK:"
+msgstr ""
+
+msgid "Coarse Dots"
+msgstr "จุดหยาบ"
+
+msgid "Collapse"
+msgstr "ยุบ"
+
+msgid "Collate"
+msgstr "เรียงชุด"
+
+msgid "Color"
+msgstr "สี"
+
+msgid "Color Balance"
+msgstr "สมดุลสี"
+
+msgid "Color Burn"
+msgstr "เบิร์นสี"
+
+msgid "Color Dodge"
+msgstr "ดอดจ์สี"
+
+msgid "Color Management"
+msgstr "การจัดการสี"
+
+msgid "Color Mode"
+msgstr "โหมดสี"
+
+msgid "Color Picker"
+msgstr "ตัวเลือกสี"
+
+msgid "Color Settings"
+msgstr "การตั้งค่าสี"
+
+msgid "Color Settings…"
+msgstr "การตั้งค่าสี…"
+
+msgid "Color Space"
+msgstr "ปริภูมิสี"
+
+msgid "Color Swatches"
+msgstr "แถบสี"
+
+msgid "Color Table"
+msgstr "ตารางสี"
+
+msgid "Color:"
+msgstr "สี:"
+
+msgid "Colorize"
+msgstr "ลงสี"
+
+msgid "Colors"
+msgstr "สี"
+
+msgid "Colors:"
+msgstr "สี:"
+
+msgid "Color…"
+msgstr "สี…"
+
+msgid "Colour"
+msgstr "สี"
+
+msgid "Column width"
+msgstr "ความกว้างคอลัมน์"
+
+msgid "Columns"
+msgstr "คอลัมน์"
+
+msgid "Columns:"
+msgstr "คอลัมน์:"
+
+msgid "Combine"
+msgstr "รวม"
+
+msgid "Command"
+msgstr "คำสั่ง"
+
+msgid "Commands:"
+msgstr "คำสั่ง:"
+
+msgid "Comment"
+msgstr "ความคิดเห็น"
+
+msgid "Comments"
+msgstr "ความคิดเห็น"
+
+msgid "Commits"
+msgstr "คอมมิต"
+
+msgid "Community"
+msgstr "ชุมชน"
+
+msgid "Company"
+msgstr "บริษัท"
+
+msgid "Compare"
+msgstr "เปรียบเทียบ"
+
+msgid "Comparison"
+msgstr "การเปรียบเทียบ"
+
+msgid "Compatibility"
+msgstr "ความเข้ากันได้"
+
+msgid "Composite"
+msgstr ""
+
+msgid "Compression"
+msgstr "การบีบอัด"
+
+msgid "Cone"
+msgstr "กรวย"
+
+msgid "Contains"
+msgstr "มีคำว่า"
+
+msgid "Continue"
+msgstr "ดำเนินการต่อ"
+
+msgid "Contrast"
+msgstr "ความเปรียบต่าง"
+
+msgid "Contributors"
+msgstr "ผู้ร่วมพัฒนา"
+
+msgid "Convert"
+msgstr "แปลง"
+
+msgid "Convert to Shape"
+msgstr "แปลงเป็นรูปร่าง"
+
+msgid "Convert to sRGB"
+msgstr "แปลงเป็น sRGB"
+
+msgid "Copies"
+msgstr "จำนวนสำเนา"
+
+msgid "Copies:"
+msgstr "จำนวนสำเนา:"
+
+msgid "Copy"
+msgstr "คัดลอก"
+
+msgid "Copyright"
+msgstr "ลิขสิทธิ์"
+
+msgid "Copyrighted"
+msgstr "มีลิขสิทธิ์"
+
+msgid "Corner"
+msgstr "มุม"
+
+msgid "Corners"
+msgstr "มุม"
+
+msgid "Correction"
+msgstr "การแก้ไข"
+
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr ""
+
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr ""
+
+msgid "Couldn't open {name}: {e}"
+msgstr "เปิด {name} ไม่ได้: {e}"
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+msgctxt "@msg"
+msgid "Couldn't open {name}: {e}"
+msgstr "เปิด {name} ไม่ได้: {e}"
+
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr ""
+
+msgid "Couldn't save where this family should be available: {error}"
+msgstr ""
+
+msgid "Country"
+msgstr "ประเทศ"
+
+msgid "Crack Brightness"
+msgstr ""
+
+msgid "Crack Depth"
+msgstr ""
+
+msgid "Crack Spacing"
+msgstr ""
+
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr ""
+
+msgid "Create"
+msgstr "สร้าง"
+
+msgid "Create Clipping Mask"
+msgstr "สร้างมาสก์ตัดขอบ"
+
+msgid "Crop"
+msgstr "ครอบตัด"
+
+msgid "Cross"
+msgstr "กากบาท"
+
+msgid "Crosshatch"
+msgstr "ลายเส้นไขว้"
+
+msgid "Crystallize"
+msgstr ""
+
+msgid "Crystallize…"
+msgstr "ตกผลึก…"
+
+msgid "Ctrl"
+msgstr ""
+
+msgid "Current"
+msgstr "ปัจจุบัน"
+
+msgid "Current page"
+msgstr "หน้าปัจจุบัน"
+
+msgid "Current Time"
+msgstr ""
+
+msgid "Curvature"
+msgstr "ความโค้ง"
+
+msgid "Curve"
+msgstr "เส้นโค้ง"
+
+msgid "Curves"
+msgstr "เส้นโค้ง"
+
+msgid "Curves…"
+msgstr "เส้นโค้ง…"
+
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgid "Customize…"
+msgstr "ปรับแต่ง…"
+
+msgid "Cut"
+msgstr "ตัด"
+
+msgid "Cyan"
+msgstr "ฟ้าอมเขียว"
+
+msgid "Dark"
+msgstr "มืด"
+
+msgid "Dark Gray"
+msgstr "เทาเข้ม"
+
+msgid "Dark gray"
+msgstr "เทาเข้ม"
+
+msgid "Dark Strokes"
+msgstr "เส้นเข้ม"
+
+msgid "Dark Theme"
+msgstr "ธีมมืด"
+
+msgid "Darken"
+msgstr "มืดลง"
+
+msgid "Darkness"
+msgstr "ความมืด"
+
+msgid "Dashed"
+msgstr "เส้นประ"
+
+msgid "Data"
+msgstr "ข้อมูล"
+
+msgid "Data Sets"
+msgstr "ชุดข้อมูล"
+
+msgid "Date"
+msgstr "วันที่"
+
+msgid "Date and Time"
+msgstr "วันที่และเวลา"
+
+msgid "Date Created"
+msgstr ""
+
+msgid "Date format"
+msgstr "รูปแบบวันที่"
+
+msgid "Dates"
+msgstr "วันที่"
+
+msgid "De-Interlace"
+msgstr ""
+
+msgid "Decrease Font Size"
+msgstr "ลดขนาดแบบอักษร"
+
+msgid "Default"
+msgstr "ค่าเริ่มต้น"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Delete Brush"
+msgstr "ลบพู่กัน"
+
+msgid "Delete Group"
+msgstr "ลบกลุ่ม"
+
+msgid "Delete Layer"
+msgstr "ลบเลเยอร์"
+
+msgid "Delete Mask"
+msgstr ""
+
+msgid "Delete Style"
+msgstr "ลบรูปแบบ"
+
+msgid "Delete Workspace"
+msgstr "ลบพื้นที่ทำงาน"
+
+msgid "Deleted"
+msgstr "ลบแล้ว"
+
+msgid "Delete…"
+msgstr ""
+
+msgid "Depth"
+msgstr "ความลึก"
+
+msgid "Desaturate"
+msgstr "ลดความอิ่มตัวของสี"
+
+msgid "Descending"
+msgstr "จากมากไปน้อย"
+
+msgid "Description"
+msgstr "คำอธิบาย"
+
+msgid "Description:"
+msgstr "คำอธิบาย:"
+
+msgid "Deselect"
+msgstr "ยกเลิกการเลือก"
+
+msgid "Deselect All"
+msgstr "ยกเลิกการเลือกทั้งหมด"
+
+msgid "Destination"
+msgstr "ปลายทาง"
+
+msgid "Destination:"
+msgstr "ปลายทาง:"
+
+msgid "Details"
+msgstr "รายละเอียด"
+
+msgid "Diagonal"
+msgstr "แนวทแยง"
+
+msgid "Diameter"
+msgstr "เส้นผ่านศูนย์กลาง"
+
+msgid "Diameter:"
+msgstr "เส้นผ่านศูนย์กลาง:"
+
+msgid "Diamond"
+msgstr "สี่เหลี่ยมข้าวหลามตัด"
+
+msgid "Difference"
+msgstr "ผลต่าง"
+
+msgid "Diffuse Glow"
+msgstr "แสงเรืองกระจาย"
+
+msgid "Diffusion"
+msgstr "การกระจาย"
+
+msgid "Digits"
+msgstr "ตัวเลข"
+
+msgid "Dimensions"
+msgstr "ขนาด"
+
+msgid "Direct Selection Tool"
+msgstr "เครื่องมือเลือกโดยตรง"
+
+msgid "Direction"
+msgstr "ทิศทาง"
+
+msgid "Direction Balance"
+msgstr "สมดุลทิศทาง"
+
+msgid "Direction:"
+msgstr "ทิศทาง:"
+
+msgid "Discard"
+msgstr "ละทิ้ง"
+
+msgid "Discord"
+msgstr ""
+
+msgid "Discretionary Ligatures"
+msgstr "อักษรควบเสริม"
+
+msgid "Dismiss"
+msgstr "ปิดข้อความ"
+
+msgid "Display"
+msgstr "การแสดงผล"
+
+msgid "Display name"
+msgstr "ชื่อที่แสดง"
+
+msgid "Distance"
+msgstr "ระยะทาง"
+
+msgid "Distort"
+msgstr "บิดเบือน"
+
+msgid "Distortion"
+msgstr "การบิดเบือน"
+
+msgid "Distribute"
+msgstr "กระจาย"
+
+msgid "Divide"
+msgstr "หาร"
+
+msgid "Dock Panel"
+msgstr "ตรึงแผง"
+
+msgid "Document"
+msgstr "เอกสาร"
+
+msgid "Document Title"
+msgstr "ชื่อเรื่องเอกสาร"
+
+msgid "Documents"
+msgstr "เอกสาร"
+
+msgid "Don't Save"
+msgstr "ไม่บันทึก"
+
+msgid "Done"
+msgstr "เสร็จสิ้น"
+
+msgid "Dot"
+msgstr "จุด"
+
+msgid "Dots"
+msgstr "จุด"
+
+msgid "Dotted"
+msgstr "เส้นประจุด"
+
+msgid "Double-click"
+msgstr "ดับเบิลคลิก"
+
+msgid "Down"
+msgstr "ลง"
+
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+msgid "Download canceled."
+msgstr ""
+
+msgid "Draft"
+msgstr "ฉบับร่าง"
+
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
+msgid "Draw"
+msgstr "วาด"
+
+msgid "Drop Shadow"
+msgstr "เงาตกกระทบ"
+
+msgid "Drop Shadow…"
+msgstr "เงาตกกระทบ…"
+
+msgid "Duplicate"
+msgstr "ทำสำเนา"
+
+msgid "Duplicate Layer"
+msgstr "ทำสำเนาเลเยอร์"
+
+msgid "Duplicate…"
+msgstr "ทำสำเนา…"
+
+msgid "Duplication"
+msgstr "การทำสำเนา"
+
+msgid "Duration"
+msgstr ""
+
+msgid "Dutch"
+msgstr "ภาษาดัตช์"
+
+msgid "Dynamic"
+msgstr "ไดนามิก"
+
+msgid "Dynamics"
+msgstr ""
+
+msgid "Edge"
+msgstr "ขอบ"
+
+msgid "Edge Brightness"
+msgstr "ความสว่างของขอบ"
+
+msgid "Edge Intensity"
+msgstr "ความเข้มของขอบ"
+
+msgid "Edge Only"
+msgstr "เฉพาะขอบ"
+
+msgid "Edge Simplicity"
+msgstr "ความเรียบง่ายของขอบ"
+
+msgid "Edge Thickness"
+msgstr "ความหนาของขอบ"
+
+msgid "Edge Width"
+msgstr "ความกว้างของขอบ"
+
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "Edit Contents"
+msgstr "แก้ไขเนื้อหา"
+
+msgid "Edit Original"
+msgstr "แก้ไขต้นฉบับ"
+
+msgid "Edit Toolbar"
+msgstr "แก้ไขแถบเครื่องมือ"
+
+msgid "Editing"
+msgstr "การแก้ไข"
+
+msgid "Edit…"
+msgstr "แก้ไข…"
+
+msgid "Effect"
+msgstr "เอฟเฟกต์"
+
+msgid "Effects"
+msgstr "เอฟเฟกต์"
+
+msgid "Elevation"
+msgstr "ระดับความสูง"
+
+msgid "Eliminate"
+msgstr "ตัดออก"
+
+msgid "Ellipse"
+msgstr "วงรี"
+
+msgid "Ellipse Tool"
+msgstr "เครื่องมือวงรี"
+
+msgid "Ellipsis"
+msgstr "จุดไข่ปลา"
+
+msgid "Em Dash"
+msgstr "ขีดยาว (Em Dash)"
+
+msgid "Em Space"
+msgstr "ช่องว่าง Em"
+
+msgid "Embed"
+msgstr "ฝัง"
+
+msgid "Emboss"
+msgstr "นูน"
+
+msgid "En Dash"
+msgstr "ขีดกลาง (En Dash)"
+
+msgid "En Space"
+msgstr "ช่องว่าง En"
+
+msgid "Enable"
+msgstr "เปิดใช้งาน"
+
+msgid "Endpoint"
+msgstr "จุดปลาย"
+
+msgid "Enlarged"
+msgstr ""
+
+msgid "Enter"
+msgstr ""
+
+msgid "Entire Font"
+msgstr "ทั้งแบบอักษร"
+
+msgid "Envelope DL"
+msgstr "ซองจดหมาย DL"
+
+msgid "Erase"
+msgstr "ลบ"
+
+msgid "Eraser"
+msgstr "ยางลบ"
+
+msgid "Eraser Tool"
+msgstr "เครื่องมือยางลบ"
+
+msgid "Error"
+msgstr "ข้อผิดพลาด"
+
+msgid "Even Fields"
+msgstr "ฟิลด์คู่"
+
+msgid "Even pages only"
+msgstr "เฉพาะหน้าคู่"
+
+msgid "Exact"
+msgstr "ตรงตามภาพ"
+
+msgid "Example: {sample}"
+msgstr "ตัวอย่าง: {sample}"
+
+msgid "Exclusion"
+msgstr ""
+
+msgid "Exit"
+msgstr "ออก"
+
+msgid "Expand"
+msgstr "ขยาย"
+
+msgid "Export"
+msgstr "ส่งออก"
+
+msgid "Export As"
+msgstr "ส่งออกเป็น"
+
+msgid "Export As…"
+msgstr "ส่งออกเป็น…"
+
+msgid "Export Options"
+msgstr ""
+
+msgid "Export PDF"
+msgstr "ส่งออก PDF"
+
+msgid "Export to"
+msgstr "ส่งออกเป็น"
+
+msgid "Exported to {path}"
+msgstr "ส่งออกไปที่ {path} แล้ว"
+
+msgid "Exported {path}"
+msgstr "ส่งออก {path} แล้ว"
+
+msgid "Export…"
+msgstr "ส่งออก…"
+
+msgid "Exposure"
+msgstr "การรับแสง"
+
+msgid "Expression"
+msgstr "นิพจน์"
+
+msgid "Extract"
+msgstr "แยกออกมา"
+
+msgid "Eyedropper"
+msgstr "ดูดสี"
+
+msgid "Eyedropper Tool"
+msgstr "เครื่องมือดูดสี"
+
+msgid "Faded Film"
+msgstr "ฟิล์มซีด"
+
+msgid "Fast"
+msgstr ""
+
+msgid "Favorites"
+msgstr "รายการโปรด"
+
+msgid "Feather"
+msgstr "ขอบนุ่ม"
+
+msgid "Field"
+msgstr "ฟิลด์"
+
+msgid "Field properties"
+msgstr "คุณสมบัติฟิลด์"
+
+msgid "Fields"
+msgstr "ฟิลด์"
+
+msgid "Fields:"
+msgstr "ฟิลด์:"
+
+msgid "File"
+msgstr "ไฟล์"
+
+msgid "File Format"
+msgstr ""
+
+msgid "File Handling"
+msgstr "การจัดการไฟล์"
+
+msgid "File Info…"
+msgstr "ข้อมูลไฟล์…"
+
+msgid "File Name"
+msgstr "ชื่อไฟล์"
+
+msgid "File Size"
+msgstr ""
+
+msgid "Files"
+msgstr "ไฟล์"
+
+msgid "Fill"
+msgstr "เติม"
+
+msgid "Fill:"
+msgstr "เติม:"
+
+msgid "Filter"
+msgstr "ตัวกรอง"
+
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr ""
+
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] ""
+
+msgid "Find"
+msgstr "ค้นหา"
+
+msgid "Find and Replace"
+msgstr "ค้นหาและแทนที่"
+
+msgid "Find Next"
+msgstr "ค้นหาถัดไป"
+
+msgid "Find:"
+msgstr "ค้นหา:"
+
+msgid "Find…"
+msgstr "ค้นหา…"
+
+msgid "Fine Dots"
+msgstr "จุดละเอียด"
+
+msgid "Finish"
+msgstr "เสร็จสิ้น"
+
+msgid "First"
+msgstr "แรก"
+
+msgid "First commit"
+msgstr "คอมมิตแรก"
+
+msgid "Fit"
+msgstr "พอดี"
+
+msgid "Fit in View"
+msgstr "พอดีกับมุมมอง"
+
+msgid "Fixed"
+msgstr "คงที่"
+
+msgid "Flash"
+msgstr ""
+
+msgid "Flatten"
+msgstr "รวมเข้ากับหน้า"
+
+msgid "Flip"
+msgstr "พลิก"
+
+msgid "Flip Horizontal"
+msgstr "พลิกแนวนอน"
+
+msgid "Flip Vertical"
+msgstr "พลิกแนวตั้ง"
+
+msgid "Focus"
+msgstr "โฟกัส"
+
+msgid "Folder"
+msgstr "โฟลเดอร์"
+
+msgid "Font"
+msgstr "แบบอักษร"
+
+msgid "Font list from {date}"
+msgstr ""
+
+msgid "Font Size"
+msgstr "ขนาดแบบอักษร"
+
+msgid "Font size"
+msgstr "ขนาดแบบอักษร"
+
+msgid "Font Size:"
+msgstr "ขนาดแบบอักษร:"
+
+msgid "Font:"
+msgstr "แบบอักษร:"
+
+msgid "Fonts"
+msgstr "แบบอักษร"
+
+msgid "Format"
+msgstr "รูปแบบ"
+
+msgid "Format:"
+msgstr "รูปแบบ:"
+
+msgid "Fractions"
+msgstr "เศษส่วน"
+
+msgid "Frame"
+msgstr "กรอบ"
+
+msgid "Free"
+msgstr "อิสระ"
+
+msgid "Free Transform"
+msgstr "แปลงรูปอิสระ"
+
+msgid "French"
+msgstr "ภาษาฝรั่งเศส"
+
+msgid "Frequency"
+msgstr "ความถี่"
+
+msgid "From"
+msgstr "จาก"
+
+msgid "Frosted"
+msgstr "ฝ้า"
+
+msgid "Full"
+msgstr "เต็ม"
+
+msgid "Full Screen"
+msgstr "เต็มหน้าจอ"
+
+msgid "Full Screen Mode"
+msgstr "โหมดเต็มหน้าจอ"
+
+msgid "Functions"
+msgstr "ฟังก์ชัน"
+
+msgid "Gamma"
+msgstr "แกมมา"
+
+msgid "Gamma Correction"
+msgstr "การแก้ไขแกมมา"
+
+msgid "Gamut Warning"
+msgstr "เตือนสีเกินขอบเขต"
+
+msgid "Gaussian Blur"
+msgstr "เบลอแบบเกาส์เซียน"
+
+msgid "Gaussian Blur…"
+msgstr "เบลอแบบเกาส์เซียน…"
+
+msgid "General"
+msgstr "ทั่วไป"
+
+msgid "General…"
+msgstr "ทั่วไป…"
+
+msgid "Generate"
+msgstr "สร้าง"
+
+msgid "Geometry"
+msgstr "รูปทรงเรขาคณิต"
+
+msgid "German"
+msgstr "ภาษาเยอรมัน"
+
+msgid "GitHub"
+msgstr ""
+
+msgid "Glass"
+msgstr "กระจก"
+
+msgid "Global"
+msgstr "ส่วนกลาง"
+
+msgid "Glow"
+msgstr "เรืองแสง"
+
+msgid "Glow Brightness"
+msgstr "ความสว่างของการเรืองแสง"
+
+msgid "Glow Size"
+msgstr "ขนาดการเรืองแสง"
+
+msgid "Glyphs"
+msgstr "ตัวอักขระ"
+
+msgid "Good"
+msgstr "ดี"
+
+msgid "Gradient"
+msgstr "ไล่ระดับสี"
+
+msgid "Gradient Tool"
+msgstr "เครื่องมือไล่ระดับสี"
+
+msgid "Gradients"
+msgstr "การไล่ระดับสี"
+
+msgid "Grain"
+msgstr "เกรน"
+
+msgid "Grain Type"
+msgstr ""
+
+msgid "Graininess"
+msgstr "ความหยาบของเกรน"
+
+msgid "Grainy Dots"
+msgstr "จุดหยาบ"
+
+msgid "Graphic"
+msgstr "กราฟิก"
+
+msgid "Graphics"
+msgstr "กราฟิก"
+
+msgid "Gray"
+msgstr "เทา"
+
+msgid "Gray Gamma 2.2"
+msgstr ""
+
+msgid "Grayscale"
+msgstr "โทนสีเทา"
+
+msgid "Green"
+msgstr "เขียว"
+
+msgid "Grid"
+msgstr "เส้นตาราง"
+
+msgid "Grid Size:"
+msgstr "ขนาดเส้นตาราง:"
+
+msgid "Grid view"
+msgstr "มุมมองตาราง"
+
+msgid "Gridline every"
+msgstr "เส้นตารางทุก"
+
+msgid "Group"
+msgstr "จัดกลุ่ม"
+
+msgid "Group with"
+msgstr "จัดกลุ่มกับ"
+
+msgid "Groups"
+msgstr "กลุ่ม"
+
+msgid "Grout Width"
+msgstr ""
+
+msgid "Guides"
+msgstr "เส้นนำ"
+
+msgid "Halftone Pattern"
+msgstr "ลวดลายฮาล์ฟโทน"
+
+msgid "Hand"
+msgstr ""
+
+msgid "Hand Tool"
+msgstr "เครื่องมือมือ"
+
+msgid "Hard"
+msgstr "แข็ง"
+
+msgid "Hard Light"
+msgstr "แสงแข็ง"
+
+msgid "Hard Mix"
+msgstr "ผสมแข็ง"
+
+msgid "Headings"
+msgstr "หัวเรื่อง"
+
+msgid "Heart"
+msgstr "หัวใจ"
+
+msgid "Height"
+msgstr "ความสูง"
+
+msgid "Height:"
+msgstr "ความสูง:"
+
+msgid "Help"
+msgstr "วิธีใช้"
+
+msgid "Hexagon"
+msgstr "หกเหลี่ยม"
+
+msgid "Hidden"
+msgstr "ซ่อนอยู่"
+
+msgid "Hidden text"
+msgstr "ข้อความที่ซ่อนอยู่"
+
+msgid "Hide"
+msgstr "ซ่อน"
+
+msgid "Hide All"
+msgstr "ซ่อนทั้งหมด"
+
+msgid "Hide Grid"
+msgstr "ซ่อนเส้นตาราง"
+
+msgid "Hide installed fonts"
+msgstr ""
+
+msgid "Hide Others"
+msgstr "ซ่อนอย่างอื่น"
+
+msgid "High"
+msgstr "สูง"
+
+msgid "High Pass"
+msgstr ""
+
+msgid "High Resolution"
+msgstr "ความละเอียดสูง"
+
+msgid "High resolution"
+msgstr "ความละเอียดสูง"
+
+msgid "Highlight Area"
+msgstr "พื้นที่เน้น"
+
+msgid "Highlights"
+msgstr "ส่วนสว่าง"
+
+msgid "Hindi"
+msgstr "ภาษาฮินดี"
+
+msgid "Histogram"
+msgstr "ฮิสโทแกรม"
+
+msgid "History"
+msgstr "ประวัติ"
+
+msgid "Hollow"
+msgstr "กลวง"
+
+msgid "Home"
+msgstr "หน้าแรก"
+
+msgid "Horizontal"
+msgstr "แนวนอน"
+
+msgid "Horizontal scale"
+msgstr "มาตราส่วนแนวนอน"
+
+msgid "Horizontal scroll bar"
+msgstr ""
+
+msgid "Horizontally"
+msgstr "แนวนอน"
+
+msgid "Hue"
+msgstr "ฮิว"
+
+msgid "Hue Shift"
+msgstr "เลื่อนฮิว"
+
+msgid "Hue/Saturation…"
+msgstr "ฮิว/ความอิ่มตัว…"
+
+msgid "Hyphenation"
+msgstr "การตัดคำด้วยยัติภังค์"
+
+msgid "Icon"
+msgstr "ไอคอน"
+
+msgid "Ignore"
+msgstr "ข้าม"
+
+msgid "Ignore All"
+msgstr "ข้ามทั้งหมด"
+
+msgid "Image"
+msgstr "รูปภาพ"
+
+msgid "Image Size"
+msgstr "ขนาดภาพ"
+
+msgid "Images"
+msgstr "รูปภาพ"
+
+msgid "Import"
+msgstr "นำเข้า"
+
+msgid "Import…"
+msgstr "นำเข้า…"
+
+msgid "In toolbar"
+msgstr ""
+
+msgid "Inches"
+msgstr "นิ้ว"
+
+msgid "Increase Font Size"
+msgstr "เพิ่มขนาดแบบอักษร"
+
+msgid "Index"
+msgstr "ดัชนี"
+
+msgid "Inflate"
+msgstr "พองออก"
+
+msgid "Info"
+msgstr "ข้อมูล"
+
+msgid "Inner Glow…"
+msgstr "เรืองแสงด้านใน…"
+
+msgid "Input:"
+msgstr "อินพุต:"
+
+msgid "Insert"
+msgstr "แทรก"
+
+msgid "Inside"
+msgstr "ด้านใน"
+
+msgid "Inspect Document"
+msgstr "ตรวจสอบเอกสาร"
+
+msgid "Install All"
+msgstr ""
+
+msgid "Install Plug-in"
+msgstr "ติดตั้งปลั๊กอิน"
+
+msgid "Install Plug-in…"
+msgstr "ติดตั้งปลั๊กอิน…"
+
+msgid "Intensity"
+msgstr "ความเข้ม"
+
+msgid "Interface"
+msgstr "ส่วนติดต่อ"
+
+msgid "Interface Language"
+msgstr "ภาษาของส่วนติดต่อ"
+
+msgid "Interface language"
+msgstr "ภาษาของส่วนติดต่อ"
+
+msgid "Interface Theme"
+msgstr "ธีมของส่วนติดต่อ"
+
+msgid "Interlaced"
+msgstr "อินเทอร์เลซ"
+
+msgid "Interpolation"
+msgstr ""
+
+msgid "Intersect"
+msgstr "ส่วนที่ตัดกัน"
+
+msgid "Intersection"
+msgstr "จุดตัด"
+
+msgid "Invert"
+msgstr "กลับสี"
+
+msgid "Invert Mask"
+msgstr "กลับด้านมาสก์"
+
+msgid "Isolate"
+msgstr "แยกเดี่ยว"
+
+msgid "Italian"
+msgstr "ภาษาอิตาลี"
+
+msgid "Italic"
+msgstr "ตัวเอียง"
+
+msgid "Japanese"
+msgstr "ภาษาญี่ปุ่น"
+
+msgid "Join"
+msgstr "รวม"
+
+msgid "Join our Discord"
+msgstr "เข้าร่วม Discord ของเรา"
+
+msgid "Join the ArtCraft Discord"
+msgstr "เข้าร่วม Discord ของ ArtCraft"
+
+msgid "Join the ArtCraft Discord…"
+msgstr "เข้าร่วม Discord ของ ArtCraft…"
+
+msgid "Join us on Discord"
+msgstr "เข้าร่วมกับเราบน Discord"
+
+msgid "just now"
+msgstr "เมื่อสักครู่"
+
+msgid "Justification"
+msgstr "การจัดเต็มแนว"
+
+msgid "Justify"
+msgstr "จัดเต็มแนว"
+
+msgid "Keep:"
+msgstr "เก็บไว้:"
+
+msgid "Kerning"
+msgstr "การจัดระยะคู่อักษร"
+
+msgid "Keyboard Shortcuts"
+msgstr "แป้นพิมพ์ลัด"
+
+msgid "Keyboard Shortcuts…"
+msgstr "แป้นพิมพ์ลัด…"
+
+msgid "Keywords"
+msgstr "คำสำคัญ"
+
+msgid "Kind"
+msgstr "ชนิด"
+
+msgid "Korean"
+msgstr "ภาษาเกาหลี"
+
+msgid "Lab"
+msgstr ""
+
+msgid "Label"
+msgstr "ป้ายชื่อ"
+
+msgid "Labels"
+msgstr "ป้ายชื่อ"
+
+msgid "Landscape"
+msgstr "แนวนอน"
+
+msgid "Language"
+msgstr "ภาษา"
+
+msgid "Language Options"
+msgstr "ตัวเลือกภาษา"
+
+msgid "Language:"
+msgstr "ภาษา:"
+
+msgid "Large"
+msgstr "ใหญ่"
+
+msgid "Lasso"
+msgstr "บ่วงบาศ"
+
+msgid "Lasso Tool"
+msgstr "เครื่องมือบ่วงบาศ"
+
+msgid "Last"
+msgstr "ล่าสุด"
+
+msgid "Last commit"
+msgstr "คอมมิตล่าสุด"
+
+msgid "Later"
+msgstr "ภายหลัง"
+
+msgid "Layer"
+msgstr "เลเยอร์"
+
+msgid "Layers"
+msgstr "เลเยอร์"
+
+msgid "Layout"
+msgstr "เค้าโครง"
+
+msgid "Layout:"
+msgstr "เค้าโครง:"
+
+msgid "Leading"
+msgstr "ระยะห่างบรรทัด"
+
+msgid "Left"
+msgstr "ซ้าย"
+
+msgid "Left Diagonal"
+msgstr "ทแยงซ้าย"
+
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr ""
+
+msgid "Left to Right"
+msgstr "ซ้ายไปขวา"
+
+msgid "Left:"
+msgstr "ซ้าย:"
+
+msgid "Legal"
+msgstr ""
+
+msgid "Length"
+msgstr "ความยาว"
+
+msgid "Length:"
+msgstr "ความยาว:"
+
+msgid "Lens Flare"
+msgstr ""
+
+msgid "Less"
+msgstr "น้อยลง"
+
+msgid "Letter"
+msgstr ""
+
+msgid "Level"
+msgstr "ระดับ"
+
+msgid "Level 1"
+msgstr ""
+
+msgid "Level 2"
+msgstr ""
+
+msgid "Level 3"
+msgstr ""
+
+msgid "Level 4"
+msgstr ""
+
+msgid "Levels"
+msgstr "ระดับสี"
+
+msgid "Levels…"
+msgstr "ระดับสี…"
+
+msgid "Libraries"
+msgstr "ไลบรารี"
+
+msgid "Library"
+msgstr "ไลบรารี"
+
+msgid "License text"
+msgstr ""
+
+msgid "Light"
+msgstr "สว่าง"
+
+msgid "Light Blue"
+msgstr "ฟ้าอ่อน"
+
+msgid "Light Direction"
+msgstr "ทิศทางแสง"
+
+msgid "Light Gray"
+msgstr "เทาอ่อน"
+
+msgid "Light gray"
+msgstr "เทาอ่อน"
+
+msgid "Light Intensity"
+msgstr "ความเข้มของแสง"
+
+msgid "Light Theme"
+msgstr "ธีมสว่าง"
+
+msgid "Light Type"
+msgstr "ประเภทแสง"
+
+msgid "Lighten"
+msgstr "สว่างขึ้น"
+
+msgid "Lighter Color"
+msgstr "สีที่สว่างกว่า"
+
+msgid "Lighting"
+msgstr "แสง"
+
+msgid "Lighting Effects"
+msgstr ""
+
+msgid "Lightness"
+msgstr "ความสว่าง"
+
+msgid "Line"
+msgstr "เส้น"
+
+msgid "Line delta"
+msgstr "ผลต่างบรรทัด"
+
+msgid "Line spacing"
+msgstr "ระยะห่างบรรทัด"
+
+msgid "Linear"
+msgstr "เชิงเส้น"
+
+msgid "Linear Burn"
+msgstr "เบิร์นเชิงเส้น"
+
+msgid "Linear Gradient"
+msgstr "ไล่ระดับสีเชิงเส้น"
+
+msgid "Linear Light"
+msgstr "แสงเชิงเส้น"
+
+msgid "Lines"
+msgstr "เส้น"
+
+msgid "Lines +/−"
+msgstr "บรรทัด +/−"
+
+msgid "Lines added"
+msgstr "บรรทัดที่เพิ่ม"
+
+msgid "Lines deleted"
+msgstr "บรรทัดที่ลบ"
+
+msgid "Link"
+msgstr "ลิงก์"
+
+msgid "Links"
+msgstr "ลิงก์"
+
+msgid "List"
+msgstr "รายการ"
+
+msgid "List View"
+msgstr "มุมมองรายการ"
+
+msgid "List view"
+msgstr "มุมมองรายการ"
+
+msgid "Location"
+msgstr "ตำแหน่ง"
+
+msgid "Location:"
+msgstr "ตำแหน่ง:"
+
+msgid "Lock"
+msgstr "ล็อก"
+
+msgid "Lock Guides"
+msgstr "ล็อกเส้นนำ"
+
+msgid "Lock Slices"
+msgstr "ล็อกชิ้นส่วน"
+
+msgid "Locked"
+msgstr "ล็อกอยู่"
+
+msgid "Long Lines"
+msgstr "เส้นยาว"
+
+msgid "Long Strokes"
+msgstr "ลายเส้นยาว"
+
+msgid "Low"
+msgstr "ต่ำ"
+
+msgid "lowercase"
+msgstr "ตัวพิมพ์เล็ก"
+
+msgid "Luminance"
+msgstr "ความสว่างของแสง"
+
+msgid "Luminosity"
+msgstr "ความส่องสว่าง"
+
+msgid "Magenta"
+msgstr "ม่วงแดง"
+
+msgid "Magic Wand Tool"
+msgstr "เครื่องมือไม้กายสิทธิ์"
+
+msgid "Magnification"
+msgstr "การขยาย"
+
+msgid "Margins"
+msgstr "ระยะขอบ"
+
+msgid "Mask"
+msgstr "มาสก์"
+
+msgid "Masks"
+msgstr ""
+
+msgid "Matte"
+msgstr "ด้าน"
+
+msgid "Maximize"
+msgstr "ขยายเต็มจอ"
+
+msgid "Maximum"
+msgstr "สูงสุด"
+
+msgid "Measure"
+msgstr "วัดระยะ"
+
+msgid "Median"
+msgstr "ค่ามัธยฐาน"
+
+msgid "Medium"
+msgstr "ปานกลาง"
+
+msgid "Medium Dots"
+msgstr "จุดขนาดกลาง"
+
+msgid "Medium Gray"
+msgstr "เทากลาง"
+
+msgid "Medium Lines"
+msgstr "เส้นขนาดกลาง"
+
+msgid "Merge"
+msgstr "ผสาน"
+
+msgid "Merge Cells"
+msgstr "ผสานเซลล์"
+
+msgid "Merge Layers"
+msgstr "ผสานเลเยอร์"
+
+msgid "Merged PRs"
+msgstr "PR ที่ผสานแล้ว"
+
+msgid "Mesh"
+msgstr "ตาข่าย"
+
+msgid "Message:"
+msgstr "ข้อความ:"
+
+msgid "Metadata"
+msgstr "เมทาดาทา"
+
+msgid "Method"
+msgstr "วิธีการ"
+
+msgid "Method:"
+msgstr "วิธีการ:"
+
+msgid "Mezzotint"
+msgstr ""
+
+msgid "Mezzotint…"
+msgstr "เมซโซทินต์…"
+
+msgid "Middle"
+msgstr "ตรงกลาง"
+
+msgid "Midpoint"
+msgstr "จุดกึ่งกลาง"
+
+msgid "Midtones"
+msgstr "โทนกลาง"
+
+msgid "Millimeters"
+msgstr "มิลลิเมตร"
+
+msgid "Minimize"
+msgstr "ย่อหน้าต่าง"
+
+msgid "Minimum"
+msgstr "ต่ำสุด"
+
+msgid "Mirror"
+msgstr "สะท้อน"
+
+msgid "Missing"
+msgstr "ขาดหาย"
+
+msgid "Mobile"
+msgstr "อุปกรณ์พกพา"
+
+msgid "Mode"
+msgstr "โหมด"
+
+msgid "Mode:"
+msgstr "โหมด:"
+
+msgid "Model"
+msgstr "โมเดล"
+
+msgid "Models"
+msgstr "โมเดล"
+
+msgid "Modern"
+msgstr "ทันสมัย"
+
+msgid "Modified"
+msgstr "แก้ไขเมื่อ"
+
+msgid "Modify"
+msgstr "ปรับเปลี่ยน"
+
+msgid "Monitor RGB"
+msgstr "RGB ของจอภาพ"
+
+msgid "Mono"
+msgstr "โมโน"
+
+msgid "Monochrome"
+msgstr "ขาวดำ"
+
+msgid "More"
+msgstr "เพิ่มเติม"
+
+msgid "More Install All options"
+msgstr ""
+
+msgid "More options for {family}"
+msgstr ""
+
+msgid "Mosaic"
+msgstr ""
+
+msgid "Mosaic Tiles"
+msgstr ""
+
+msgid "Motion"
+msgstr "การเคลื่อนไหว"
+
+msgid "Move"
+msgstr "ย้าย"
+
+msgid "Move Down"
+msgstr "ย้ายลง"
+
+msgid "Move Panel"
+msgstr "ย้ายแผง"
+
+msgid "Move Up"
+msgstr "ย้ายขึ้น"
+
+msgid "Multiply"
+msgstr "คูณ"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "Name (A–Z)"
+msgstr "ชื่อ (A–Z)"
+
+msgid "Name:"
+msgstr "ชื่อ:"
+
+msgid "Navigation"
+msgstr "การนำทาง"
+
+msgid "Navigator"
+msgstr "ตัวนำทาง"
+
+msgid "Neon Glow"
+msgstr "เรืองแสงนีออน"
+
+msgid "Never"
+msgstr "ไม่เลย"
+
+msgid "New"
+msgstr "ใหม่"
+
+msgid "New Document"
+msgstr "เอกสารใหม่"
+
+msgid "New document"
+msgstr "เอกสารใหม่"
+
+msgid "New from Template"
+msgstr "สร้างใหม่จากเทมเพลต"
+
+msgid "New Group"
+msgstr "กลุ่มใหม่"
+
+msgid "New Guide"
+msgstr "เส้นนำใหม่"
+
+msgid "New Layer"
+msgstr "เลเยอร์ใหม่"
+
+msgid "New Layer…"
+msgstr "เลเยอร์ใหม่…"
+
+msgid "New Style…"
+msgstr "รูปแบบใหม่…"
+
+msgid "New Swatch…"
+msgstr "แถบสีใหม่…"
+
+msgid "New Window"
+msgstr "หน้าต่างใหม่"
+
+msgid "New Workspace"
+msgstr "พื้นที่ทำงานใหม่"
+
+msgid "New Workspace…"
+msgstr "พื้นที่ทำงานใหม่…"
+
+msgid "New…"
+msgstr "ใหม่…"
+
+msgid "Next"
+msgstr "ถัดไป"
+
+msgid "Next Appearance Mode"
+msgstr "โหมดการแสดงผลถัดไป"
+
+msgid "Next Change"
+msgstr "การเปลี่ยนแปลงถัดไป"
+
+msgid "Next Page"
+msgstr "หน้าถัดไป"
+
+msgid "Next page"
+msgstr "หน้าถัดไป"
+
+msgid "No"
+msgstr "ไม่"
+
+msgid "No Color"
+msgstr "ไม่มีสี"
+
+msgid "No Dither"
+msgstr "ไม่ใช้ดิเธอร์"
+
+msgid "No Document"
+msgstr "ไม่มีเอกสาร"
+
+msgid "No document"
+msgstr "ไม่มีเอกสาร"
+
+msgid "No document open"
+msgstr "ไม่มีเอกสารเปิดอยู่"
+
+msgid "No fonts match “{text}”"
+msgstr ""
+
+msgid "No limit"
+msgstr "ไม่จำกัด"
+
+msgid "No matches."
+msgstr "ไม่พบรายการที่ตรงกัน"
+
+msgid "No matching commands"
+msgstr "ไม่มีคำสั่งที่ตรงกัน"
+
+msgid "No recent files"
+msgstr "ไม่มีไฟล์ล่าสุด"
+
+msgid "No results"
+msgstr "ไม่พบผลลัพธ์"
+
+msgid "No Selection"
+msgstr "ไม่มีส่วนที่เลือก"
+
+msgid "No selection"
+msgstr "ไม่มีส่วนที่เลือก"
+
+msgid "Noise"
+msgstr "นอยส์"
+
+msgid "Nonbreaking Space"
+msgstr "ช่องว่างไม่ตัดบรรทัด"
+
+msgid "None"
+msgstr "ไม่มี"
+
+msgid "Normal"
+msgstr "ปกติ"
+
+msgid "Not available"
+msgstr "ไม่พร้อมใช้งาน"
+
+msgid "NTSC Colors"
+msgstr "สี NTSC"
+
+msgid "Number"
+msgstr "ตัวเลข"
+
+msgid "Object"
+msgstr "วัตถุ"
+
+msgid "Octagon"
+msgstr "แปดเหลี่ยม"
+
+msgid "Odd Fields"
+msgstr "ฟิลด์คี่"
+
+msgid "Odd pages only"
+msgstr "เฉพาะหน้าคี่"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "Offline"
+msgstr "ออฟไลน์"
+
+msgid "Offset"
+msgstr "ระยะเยื้อง"
+
+msgid "Offset:"
+msgstr "ระยะเยื้อง:"
+
+msgid "OK"
+msgstr "ตกลง"
+
+msgid "Omit"
+msgstr "ละเว้น"
+
+msgid "On"
+msgstr "เปิด"
+
+msgid "Only Web Colors"
+msgstr "เฉพาะสีเว็บ"
+
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr ""
+
+msgid "Opacity"
+msgstr "ความทึบ"
+
+msgid "Opacity:"
+msgstr "ความทึบ:"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Open link"
+msgstr "เปิดลิงก์"
+
+msgid "Open Recent"
+msgstr "เปิดไฟล์ล่าสุด"
+
+msgid "OpenType"
+msgstr ""
+
+msgid "Open…"
+msgstr "เปิด…"
+
+msgid "Optimized"
+msgstr "ปรับให้เหมาะสมแล้ว"
+
+msgid "Options"
+msgstr "ตัวเลือก"
+
+msgid "Options…"
+msgstr "ตัวเลือก…"
+
+msgid "Orange"
+msgstr "ส้ม"
+
+msgid "Ordinals"
+msgstr "เลขลำดับที่"
+
+msgid "Orientation"
+msgstr "การวางแนว"
+
+msgid "Orientation:"
+msgstr "การวางแนว:"
+
+msgid "Original"
+msgstr "ต้นฉบับ"
+
+msgid "Other"
+msgstr "อื่น ๆ"
+
+msgid "Outer Glow…"
+msgstr "เรืองแสงด้านนอก…"
+
+msgid "Outline"
+msgstr "เค้าโครงร่าง"
+
+msgid "Output"
+msgstr "ผลลัพธ์"
+
+msgid "Output:"
+msgstr "เอาต์พุต:"
+
+msgid "Outside"
+msgstr "ด้านนอก"
+
+msgid "Oval"
+msgstr "วงรี"
+
+msgid "Overlap:"
+msgstr "ส่วนซ้อนทับ:"
+
+msgid "Overlay"
+msgstr "ซ้อนทับ"
+
+msgid "Package…"
+msgstr "รวมแพ็กเกจ…"
+
+msgid "Page"
+msgstr "หน้า"
+
+msgid "Page {page} of {pages}"
+msgstr "หน้า {page} จาก {pages}"
+
+msgid "Pages"
+msgstr "หน้า"
+
+msgid "Painting"
+msgstr "การวาดภาพ"
+
+msgid "Panel"
+msgstr ""
+
+msgid "Panel menu"
+msgstr "เมนูแผง"
+
+msgid "Panel Options…"
+msgstr "ตัวเลือกแผง…"
+
+msgid "Panels"
+msgstr "แผง"
+
+msgid "Paper"
+msgstr "กระดาษ"
+
+msgid "Paragraph"
+msgstr "ย่อหน้า"
+
+msgid "Paragraph Styles"
+msgstr "รูปแบบย่อหน้า"
+
+msgid "Password"
+msgstr "รหัสผ่าน"
+
+msgid "Paste"
+msgstr "วาง"
+
+msgid "Paste Special"
+msgstr "วางแบบพิเศษ"
+
+msgid "Patchwork"
+msgstr ""
+
+msgid "Path"
+msgstr "เส้นทาง"
+
+msgid "Path:"
+msgstr "พาธ:"
+
+msgid "Paths"
+msgstr "เส้นทาง"
+
+msgid "Pattern"
+msgstr "ลวดลาย"
+
+msgid "Pattern Type"
+msgstr "ประเภทลวดลาย"
+
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+msgid "Pen"
+msgstr "ปากกา"
+
+msgid "Pen Tool"
+msgstr "เครื่องมือปากกา"
+
+msgid "Pencil"
+msgstr "ดินสอ"
+
+msgid "Pencil Tool"
+msgstr "เครื่องมือดินสอ"
+
+msgid "Pentagon"
+msgstr "ห้าเหลี่ยม"
+
+msgid "Percent"
+msgstr "เปอร์เซ็นต์"
+
+msgid "Percentage"
+msgstr "เปอร์เซ็นต์"
+
+msgid "Performance"
+msgstr "ประสิทธิภาพ"
+
+msgid "Perimeter"
+msgstr "เส้นรอบรูป"
+
+msgid "Perspective"
+msgstr "มุมมองทัศนมิติ"
+
+msgid "Photo"
+msgstr "รูปถ่าย"
+
+msgid "Photocopy"
+msgstr "สำเนาถ่ายเอกสาร"
+
+msgid "Picas"
+msgstr "ไพก้า"
+
+msgid "Pin Light"
+msgstr ""
+
+msgid "Pink"
+msgstr "ชมพู"
+
+msgid "Pixel"
+msgstr "พิกเซล"
+
+msgid "Pixelate"
+msgstr "ทำเป็นพิกเซล"
+
+msgid "Pixels"
+msgstr "พิกเซล"
+
+msgid "Play"
+msgstr "เล่น"
+
+msgid "Plug-ins"
+msgstr "ปลั๊กอิน"
+
+msgid "Point"
+msgstr "จุด"
+
+msgid "Pointillize"
+msgstr ""
+
+msgid "Pointillize…"
+msgstr "เม็ดสี…"
+
+msgid "Points"
+msgstr "จุด"
+
+msgid "Polygon"
+msgstr "รูปหลายเหลี่ยม"
+
+msgid "Polygon Tool"
+msgstr "เครื่องมือรูปหลายเหลี่ยม"
+
+msgid "Polyline"
+msgstr "เส้นหลายช่วง"
+
+msgid "Portrait"
+msgstr "แนวตั้ง"
+
+msgid "Portuguese"
+msgstr "ภาษาโปรตุเกส"
+
+msgid "Position"
+msgstr "ตำแหน่ง"
+
+msgid "Position:"
+msgstr "ตำแหน่ง:"
+
+msgid "Postcard"
+msgstr "ไปรษณียบัตร"
+
+msgid "Poster"
+msgstr "โปสเตอร์"
+
+msgid "Poster Edges"
+msgstr "ขอบแบบโปสเตอร์"
+
+msgid "Posterization"
+msgstr "การลดระดับสี"
+
+msgid "Posterize"
+msgstr "ลดระดับสี"
+
+msgid "Preferences"
+msgstr "การตั้งค่า"
+
+msgid "Preferences…"
+msgstr "การตั้งค่า…"
+
+msgid "Prefix"
+msgstr "คำนำหน้า"
+
+msgid "Preserve"
+msgstr "คงไว้"
+
+msgid "Preserve Luminosity"
+msgstr "คงความสว่าง"
+
+msgid "Preset"
+msgstr "ค่าที่กำหนดไว้ล่วงหน้า"
+
+msgid "Preset Manager"
+msgstr ""
+
+msgid "Preset:"
+msgstr "ค่าที่กำหนดไว้ล่วงหน้า:"
+
+msgid "Presets"
+msgstr "ค่าที่กำหนดไว้ล่วงหน้า"
+
+msgid "Presets:"
+msgstr "ค่าที่กำหนดไว้ล่วงหน้า:"
+
+msgid "Press keys…"
+msgstr "กดแป้น…"
+
+msgid "Pressure"
+msgstr "แรงกด"
+
+msgid "Preview"
+msgstr "ตัวอย่าง"
+
+msgid "Preview of {family} unavailable"
+msgstr ""
+
+msgid "Previous"
+msgstr "ก่อนหน้า"
+
+msgid "Previous Change"
+msgstr "การเปลี่ยนแปลงก่อนหน้า"
+
+msgid "Previous Page"
+msgstr "หน้าก่อนหน้า"
+
+msgid "Previous page"
+msgstr "หน้าก่อนหน้า"
+
+msgid "Print"
+msgstr "พิมพ์"
+
+msgid "Printer"
+msgstr "เครื่องพิมพ์"
+
+msgid "Printer:"
+msgstr "เครื่องพิมพ์:"
+
+msgid "Printing"
+msgstr "การพิมพ์"
+
+msgid "Print…"
+msgstr "พิมพ์…"
+
+msgid "Profile"
+msgstr "โปรไฟล์"
+
+msgid "Progressive"
+msgstr "แบบโปรเกรสซีฟ"
+
+msgid "Proof Setup"
+msgstr "ตั้งค่าการพิสูจน์สี"
+
+msgid "Properties"
+msgstr "คุณสมบัติ"
+
+msgid "Protect"
+msgstr "ป้องกัน"
+
+msgid "PRs"
+msgstr "PR"
+
+msgid "Public Domain"
+msgstr "สาธารณสมบัติ"
+
+msgid "Punctuation"
+msgstr "เครื่องหมายวรรคตอน"
+
+msgid "Purple"
+msgstr "ม่วง"
+
+msgid "Pyramid"
+msgstr "พีระมิด"
+
+msgid "Quality"
+msgstr "คุณภาพ"
+
+msgid "Quick Actions"
+msgstr "การดำเนินการด่วน"
+
+msgid "Radial"
+msgstr "แบบรัศมี"
+
+msgid "Radial Blur"
+msgstr "เบลอแบบรัศมี"
+
+msgid "Radial Blur…"
+msgstr "เบลอแบบรัศมี…"
+
+msgid "Radial Gradient"
+msgstr "การไล่ระดับสีแบบรัศมี"
+
+msgid "Radius"
+msgstr "รัศมี"
+
+msgid "Radius:"
+msgstr "รัศมี:"
+
+msgid "Random"
+msgstr "สุ่ม"
+
+msgid "Range"
+msgstr "ช่วง"
+
+msgid "Range:"
+msgstr "ช่วง:"
+
+msgid "Rasterize"
+msgstr "แปลงเป็นแรสเตอร์"
+
+msgid "Ratio"
+msgstr "อัตราส่วน"
+
+msgid "Rays"
+msgstr "รังสี"
+
+msgid "Ready"
+msgstr "พร้อมใช้"
+
+msgid "Real name"
+msgstr "ชื่อจริง"
+
+msgid "Recent"
+msgstr "ล่าสุด"
+
+msgid "Recent Colors"
+msgstr "สีที่ใช้ล่าสุด"
+
+msgid "Recent Files"
+msgstr "ไฟล์ล่าสุด"
+
+msgid "Recover"
+msgstr "กู้คืน"
+
+msgid "Rectangle"
+msgstr "สี่เหลี่ยม"
+
+msgid "Rectangle Tool"
+msgstr "เครื่องมือสี่เหลี่ยมผืนผ้า"
+
+msgid "Rectangular"
+msgstr "สี่เหลี่ยมผืนผ้า"
+
+msgid "Red"
+msgstr "แดง"
+
+msgid "Redo"
+msgstr "ทำซ้ำ"
+
+msgid "Reduce Noise"
+msgstr "ลดสัญญาณรบกวน"
+
+msgid "Refine"
+msgstr "ปรับแต่ง"
+
+msgid "Reflected"
+msgstr "แบบสะท้อน"
+
+msgid "Refresh"
+msgstr "รีเฟรช"
+
+msgid "Regular"
+msgstr "ปกติ"
+
+msgid "Relative"
+msgstr "สัมพัทธ์"
+
+msgid "Relative Colorimetric"
+msgstr "เทียบสีแบบสัมพัทธ์"
+
+msgid "Relaxed"
+msgstr "ผ่อนคลาย"
+
+msgid "Relief"
+msgstr ""
+
+msgid "Reload"
+msgstr "โหลดใหม่"
+
+msgid "Remove"
+msgstr "เอาออก"
+
+msgid "Remove Background"
+msgstr "ลบพื้นหลัง"
+
+msgid "Remove from favorites"
+msgstr "นำออกจากรายการโปรด"
+
+msgid "Remove {family}?"
+msgstr ""
+
+msgid "Rename"
+msgstr "เปลี่ยนชื่อ"
+
+msgid "Rename Group…"
+msgstr "เปลี่ยนชื่อกลุ่ม…"
+
+msgid "Rename Style"
+msgstr "เปลี่ยนชื่อรูปแบบ"
+
+msgid "Rename…"
+msgstr "เปลี่ยนชื่อ…"
+
+msgid "Repeat"
+msgstr "ทำซ้ำ"
+
+msgid "Replace"
+msgstr "แทนที่"
+
+msgid "Replace {family}?"
+msgstr ""
+
+msgid "Replace:"
+msgstr "แทนที่:"
+
+msgid "Reply"
+msgstr "ตอบกลับ"
+
+msgid "Report"
+msgstr "รายงาน"
+
+msgid "Report an Issue…"
+msgstr "รายงานปัญหา…"
+
+msgid "Reselect"
+msgstr "เลือกใหม่"
+
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgid "Reset Preferences"
+msgstr "รีเซ็ตการตั้งค่า"
+
+msgid "Reset Zero Point"
+msgstr ""
+
+msgid "Reset…"
+msgstr "รีเซ็ต…"
+
+msgid "Resize panel window"
+msgstr "ปรับขนาดหน้าต่างแผง"
+
+msgid "Resize panels"
+msgstr "ปรับขนาดแผง"
+
+msgid "Resize views"
+msgstr ""
+
+msgid "Resolution"
+msgstr "ความละเอียด"
+
+msgid "Resolution:"
+msgstr "ความละเอียด:"
+
+msgid "Restore"
+msgstr "คืนขนาด"
+
+msgid "Result"
+msgstr "ผลลัพธ์"
+
+msgid "Resume"
+msgstr "ทำต่อ"
+
+msgid "Reveal in Finder"
+msgstr "แสดงใน Finder"
+
+msgid "Reverse"
+msgstr "กลับด้าน"
+
+msgid "Reverse the order"
+msgstr "กลับลำดับ"
+
+msgid "Revert"
+msgstr "ย้อนกลับเป็นฉบับที่บันทึกไว้"
+
+msgid "Review"
+msgstr "ตรวจทาน"
+
+msgid "RGB"
+msgstr ""
+
+msgid "RGB Color"
+msgstr "สี RGB"
+
+msgid "RGB:"
+msgstr ""
+
+msgid "Right"
+msgstr "ขวา"
+
+msgid "Right Diagonal"
+msgstr "เส้นทแยงขวา"
+
+msgid "Right:"
+msgstr "ขวา:"
+
+msgid "Rotate"
+msgstr "หมุน"
+
+msgid "Rotate:"
+msgstr "หมุน:"
+
+msgid "Rotation"
+msgstr "การหมุน"
+
+msgid "Rotation:"
+msgstr "การหมุน:"
+
+msgid "Rounded Rectangle"
+msgstr "สี่เหลี่ยมมุมมน"
+
+msgid "Roundness"
+msgstr "ความมน"
+
+msgid "Roundness:"
+msgstr "ความมน:"
+
+msgid "Rows"
+msgstr "แถว"
+
+msgid "Ruler"
+msgstr "ไม้บรรทัด"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
+
+msgid "Rulers"
+msgstr "ไม้บรรทัด"
+
+msgid "Rulers & Grids"
+msgstr "ไม้บรรทัดและเส้นตาราง"
+
+msgid "Russian"
+msgstr "ภาษารัสเซีย"
+
+msgid "Same name installed"
+msgstr ""
+
+msgid "Sample Size"
+msgstr ""
+
+msgid "Samples load when you reconnect."
+msgstr ""
+
+msgid "Sandstone"
+msgstr ""
+
+msgid "Saturation"
+msgstr "ความอิ่มตัวของสี"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Save a Copy"
+msgstr "บันทึกสำเนา"
+
+msgid "Save a Copy…"
+msgstr "บันทึกสำเนา…"
+
+msgid "Save As"
+msgstr "บันทึกเป็น"
+
+msgid "Save as PDF"
+msgstr "บันทึกเป็น PDF"
+
+msgid "Save as Template"
+msgstr "บันทึกเป็นเทมเพลต"
+
+msgid "Save as Template…"
+msgstr "บันทึกเป็นเทมเพลต…"
+
+msgid "Save As…"
+msgstr "บันทึกเป็น…"
+
+msgid "Save Preset…"
+msgstr "บันทึกค่าที่กำหนดไว้ล่วงหน้า…"
+
+msgid "Save Selection"
+msgstr "บันทึกส่วนที่เลือก"
+
+msgid "Save Selection…"
+msgstr "บันทึกส่วนที่เลือก…"
+
+msgid "Saved"
+msgstr "บันทึกแล้ว"
+
+msgid "Save…"
+msgstr "บันทึก…"
+
+msgid "Scale"
+msgstr "มาตราส่วน"
+
+msgid "Scale:"
+msgstr "มาตราส่วน:"
+
+msgid "Scaling"
+msgstr "การปรับขนาด"
+
+msgid "Scratch Disks"
+msgstr "ดิสก์พักข้อมูล"
+
+msgid "Scratch Disks…"
+msgstr "ดิสก์พักข้อมูล…"
+
+msgid "Screen"
+msgstr "หน้าจอ"
+
+msgid "Screen Mode"
+msgstr "โหมดหน้าจอ"
+
+msgid "Scripts"
+msgstr "สคริปต์"
+
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "Search Tools"
+msgstr ""
+
+msgid "Security"
+msgstr "ความปลอดภัย"
+
+msgid "Segments"
+msgstr "ส่วน"
+
+msgid "Select"
+msgstr "เลือก"
+
+msgid "Select a font to see its styles."
+msgstr ""
+
+msgid "Select All"
+msgstr "เลือกทั้งหมด"
+
+msgid "Select Objects"
+msgstr "เลือกวัตถุ"
+
+msgid "Select:"
+msgstr "เลือก:"
+
+msgid "Selected pages"
+msgstr "หน้าที่เลือก"
+
+msgid "Selection"
+msgstr "ส่วนที่เลือก"
+
+msgid "Selection Tool"
+msgstr "เครื่องมือเลือก"
+
+msgid "Selective"
+msgstr "เฉพาะส่วน"
+
+msgid "Send Backward"
+msgstr "ส่งไปข้างหลัง"
+
+msgid "Send to Back"
+msgstr "ส่งไปไว้หลังสุด"
+
+msgid "Sensitivity"
+msgstr "ความไว"
+
+msgid "Sent to {printer}"
+msgstr "ส่งไปที่ {printer} แล้ว"
+
+msgid "Services"
+msgstr "บริการ"
+
+msgid "Set"
+msgstr "ตั้งค่า"
+
+msgid "Set as Default"
+msgstr "ตั้งเป็นค่าเริ่มต้น"
+
+msgid "Set:"
+msgstr "ชุด:"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "Settings:"
+msgstr ""
+
+msgid "Settings…"
+msgstr "การตั้งค่า…"
+
+msgid "Shadow"
+msgstr "เงา"
+
+msgid "Shadows"
+msgstr "เงามืด"
+
+msgid "Shape"
+msgstr "รูปร่าง"
+
+msgid "Shape Effects"
+msgstr "เอฟเฟกต์รูปร่าง"
+
+msgid "Shape:"
+msgstr "รูปร่าง:"
+
+msgid "Shapes"
+msgstr "รูปร่าง"
+
+msgid "Share"
+msgstr "แชร์"
+
+msgid "Sharpen"
+msgstr "เพิ่มความคมชัด"
+
+msgid "Sharpness"
+msgstr "ความคมชัด"
+
+msgid "Shift"
+msgstr ""
+
+msgid "Short Lines"
+msgstr "เส้นสั้น"
+
+msgid "Short Strokes"
+msgstr "ฝีแปรงสั้น"
+
+msgid "Shortcut"
+msgstr "แป้นพิมพ์ลัด"
+
+msgid "Shortcuts"
+msgstr "แป้นพิมพ์ลัด"
+
+msgid "Show"
+msgstr "แสดง"
+
+msgid "Show All"
+msgstr "แสดงทั้งหมด"
+
+msgid "Show Grid"
+msgstr "แสดงเส้นตาราง"
+
+msgid "Show Guides"
+msgstr "แสดงเส้นนำ"
+
+msgid "Show in Folder"
+msgstr "แสดงในโฟลเดอร์"
+
+msgid "Show Installed"
+msgstr ""
+
+msgid "Show License Text"
+msgstr ""
+
+msgid "Show Mask"
+msgstr "แสดงมาสก์"
+
+msgid "Show Mesh"
+msgstr "แสดงตาข่าย"
+
+msgid "Show Notice"
+msgstr ""
+
+msgid "Show Rulers"
+msgstr "แสดงไม้บรรทัด"
+
+msgid "Show rulers"
+msgstr "แสดงไม้บรรทัด"
+
+msgid "Show Tool Tips"
+msgstr "แสดงคำแนะนำเครื่องมือ"
+
+msgid "Show:"
+msgstr "แสดง:"
+
+msgid "Sides:"
+msgstr "จำนวนด้าน:"
+
+msgid "Simplify"
+msgstr "ลดความซับซ้อน"
+
+msgid "Size"
+msgstr "ขนาด"
+
+msgid "Size:"
+msgstr "ขนาด:"
+
+msgid "Sketch"
+msgstr "ภาพร่าง"
+
+msgid "Skew"
+msgstr "เอียง"
+
+msgid "Slice"
+msgstr "ชิ้นส่วน"
+
+msgid "Slice Options"
+msgstr "ตัวเลือกชิ้นส่วน"
+
+msgid "Slice Options…"
+msgstr "ตัวเลือกชิ้นส่วน…"
+
+msgid "Slice Tool"
+msgstr "เครื่องมือแบ่งชิ้นส่วน"
+
+msgid "Slices"
+msgstr "ชิ้นส่วน"
+
+msgid "Small"
+msgstr "เล็ก"
+
+msgid "Small Caps"
+msgstr "ตัวพิมพ์ใหญ่ขนาดเล็ก"
+
+msgid "Smart Blur"
+msgstr "เบลออัจฉริยะ"
+
+msgid "Smart Blur…"
+msgstr "เบลออัจฉริยะ…"
+
+msgid "Smart Guides"
+msgstr "เส้นนำอัจฉริยะ"
+
+msgid "Smart quotes"
+msgstr "อัญประกาศแบบโค้ง"
+
+msgid "Smoothness"
+msgstr "ความเรียบ"
+
+msgid "Snap to Grid"
+msgstr "ยึดกับเส้นตาราง"
+
+msgid "Soft"
+msgstr "นุ่ม"
+
+msgid "Soft Light"
+msgstr "แสงนุ่ม"
+
+msgid "Soften"
+msgstr "ทำให้นุ่มนวล"
+
+msgid "Softness"
+msgstr "ความนุ่ม"
+
+msgid "Solarize"
+msgstr "โซลาไรซ์"
+
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr ""
+
+msgid "Sort"
+msgstr "เรียงลำดับ"
+
+msgid "Sort by"
+msgstr "เรียงตาม"
+
+msgid "Source"
+msgstr "แหล่งที่มา"
+
+msgid "Source code on GitHub"
+msgstr "ซอร์สโค้ดบน GitHub"
+
+msgid "Spaces"
+msgstr "ช่องว่าง"
+
+msgid "Spacing"
+msgstr "ระยะห่าง"
+
+msgid "Spacing:"
+msgstr "ระยะห่าง:"
+
+msgid "Spanish"
+msgstr "ภาษาสเปน"
+
+msgid "Spatter"
+msgstr "กระเซ็น"
+
+msgid "Special"
+msgstr "พิเศษ"
+
+msgid "Speckle"
+msgstr ""
+
+msgid "Speed"
+msgstr "ความเร็ว"
+
+msgid "Spelling"
+msgstr "การสะกด"
+
+msgid "Spherize"
+msgstr ""
+
+msgid "Split"
+msgstr "แบ่ง"
+
+msgid "Spot Color"
+msgstr "สีพิเศษ"
+
+msgid "Spray Radius"
+msgstr "รัศมีการพ่น"
+
+msgid "Square"
+msgstr "สี่เหลี่ยมจัตุรัส"
+
+msgid "Square Size"
+msgstr ""
+
+msgid "sRGB IEC61966-2.1"
+msgstr ""
+
+msgid "Stacked"
+msgstr "แบบซ้อน"
+
+msgid "Stained Glass"
+msgstr ""
+
+msgid "Stamp"
+msgstr "ตราประทับ"
+
+msgid "Standard"
+msgstr "มาตรฐาน"
+
+msgid "Standard Ligatures"
+msgstr "อักษรควบมาตรฐาน"
+
+msgid "Star"
+msgstr "ดาว"
+
+msgid "Start at:"
+msgstr "เริ่มที่:"
+
+msgid "Statistics"
+msgstr "สถิติ"
+
+msgid "Status"
+msgstr "สถานะ"
+
+msgid "Status Bar"
+msgstr "แถบสถานะ"
+
+msgid "Stippled"
+msgstr ""
+
+msgid "Stop"
+msgstr "หยุด"
+
+msgid "Strength"
+msgstr "ความแรง"
+
+msgid "Stretch"
+msgstr "ยืด"
+
+msgid "Strikethrough"
+msgstr "ขีดฆ่า"
+
+msgid "Stroke"
+msgstr "เส้นขอบ"
+
+msgid "Stroke Color"
+msgstr "สีเส้นขอบ"
+
+msgid "Stroke Length"
+msgstr "ความยาวฝีแปรง"
+
+msgid "Stroke Options"
+msgstr "ตัวเลือกเส้นขอบ"
+
+msgid "Stroke:"
+msgstr "เส้นขอบ:"
+
+msgid "Studio"
+msgstr "สตูดิโอ"
+
+msgid "Style"
+msgstr "รูปแบบ"
+
+msgid "Style:"
+msgstr "รูปแบบ:"
+
+msgid "Styles"
+msgstr "รูปแบบ"
+
+msgid "Stylize"
+msgstr "สไตไลซ์"
+
+msgid "Subdivisions"
+msgstr "การแบ่งย่อย"
+
+msgid "Subject"
+msgstr "หัวเรื่อง"
+
+msgid "Subscript"
+msgstr "ตัวห้อย"
+
+msgid "Subset"
+msgstr "เซตย่อย"
+
+msgid "Subtitle"
+msgstr ""
+
+msgid "Subtract"
+msgstr "ลบออก"
+
+msgid "Sumi-e"
+msgstr "ซูมิเอะ"
+
+msgid "Summary"
+msgstr "สรุป"
+
+msgid "Superscript"
+msgstr "ตัวยก"
+
+msgid "Swatches"
+msgstr "แถบสี"
+
+msgid "Symbol"
+msgstr "สัญลักษณ์"
+
+msgid "Symbols"
+msgstr "สัญลักษณ์"
+
+msgid "Sync with system"
+msgstr "ตามระบบ"
+
+msgid "System"
+msgstr "ระบบ"
+
+msgid "Tab"
+msgstr "แท็บ"
+
+msgid "Table"
+msgstr "ตาราง"
+
+msgid "Table style"
+msgstr "รูปแบบตาราง"
+
+msgid "Tables"
+msgstr "ตาราง"
+
+msgid "Tabloid"
+msgstr ""
+
+msgid "Tabs"
+msgstr "แท็บ"
+
+msgid "Taper"
+msgstr "เรียวปลาย"
+
+msgid "Target"
+msgstr "เป้าหมาย"
+
+msgid "Target:"
+msgstr "เป้าหมาย:"
+
+msgid "Temperature"
+msgstr "อุณหภูมิสี"
+
+msgid "Templates"
+msgstr "เทมเพลต"
+
+msgid "Text"
+msgstr "ข้อความ"
+
+msgid "Text color"
+msgstr "สีข้อความ"
+
+msgid "Text:"
+msgstr "ข้อความ:"
+
+msgid "Texture"
+msgstr "พื้นผิว"
+
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr ""
+
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr ""
+
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr ""
+
+msgid "The passwords don't match."
+msgstr "รหัสผ่านไม่ตรงกัน"
+
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr ""
+
+msgid "Theme"
+msgstr "ธีม"
+
+msgid "There are no font files to remove."
+msgstr ""
+
+msgid "Thickness"
+msgstr "ความหนา"
+
+msgid "This document has no bookmarks."
+msgstr "เอกสารนี้ไม่มีบุ๊กมาร์ก"
+
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr ""
+
+msgid "Threshold"
+msgstr "ค่าขีดแบ่ง"
+
+msgid "Thumbnails"
+msgstr "ภาพขนาดย่อ"
+
+msgid "Tile"
+msgstr "เรียงต่อกัน"
+
+msgid "Tile Size"
+msgstr ""
+
+msgid "Tilt"
+msgstr ""
+
+msgid "Time"
+msgstr "เวลา"
+
+msgid "Timecode"
+msgstr "ไทม์โค้ด"
+
+msgid "Timeline"
+msgstr "ไทม์ไลน์"
+
+msgid "Tint"
+msgstr "สีเจือ"
+
+msgid "Tint Color"
+msgstr ""
+
+msgid "Title"
+msgstr "ชื่อเรื่อง"
+
+msgid "To"
+msgstr "ถึง"
+
+msgid "Tolerance"
+msgstr "ค่าความคลาดเคลื่อน"
+
+msgid "Tolerance:"
+msgstr "ค่าความคลาดเคลื่อน:"
+
+msgid "Tool"
+msgstr "เครื่องมือ"
+
+msgid "Toolbars"
+msgstr "แถบเครื่องมือ"
+
+msgid "Tools"
+msgstr "เครื่องมือ"
+
+msgid "Top"
+msgstr "บน"
+
+msgid "Top Left"
+msgstr "บนซ้าย"
+
+msgid "Top Right"
+msgstr "บนขวา"
+
+msgid "Top:"
+msgstr "บน:"
+
+msgid "Total"
+msgstr "รวม"
+
+msgid "Total:"
+msgstr "รวม:"
+
+msgid "Tracking"
+msgstr "ระยะห่างตัวอักษร"
+
+msgid "Transform"
+msgstr "แปลงรูป"
+
+msgid "Translate"
+msgstr "แปลภาษา"
+
+msgid "Transparency"
+msgstr "ความโปร่งใส"
+
+msgid "Transparent"
+msgstr "โปร่งใส"
+
+msgid "Trap…"
+msgstr "แทรปสี…"
+
+msgid "Triangle"
+msgstr "สามเหลี่ยม"
+
+msgid "Try {family} again"
+msgstr ""
+
+msgid "Turbulent"
+msgstr ""
+
+msgid "Twirl"
+msgstr "หมุนวน"
+
+msgid "Twist"
+msgstr "บิด"
+
+msgid "Type"
+msgstr "ประเภท"
+
+msgid "Type Tool"
+msgstr "เครื่องมือข้อความ"
+
+msgid "Type:"
+msgstr "ประเภท:"
+
+msgid "Typewriter"
+msgstr "พิมพ์ดีด"
+
+msgid "Type…"
+msgstr "พิมพ์…"
+
+msgid "Typing"
+msgstr "การพิมพ์"
+
+msgid "Underline"
+msgstr "ขีดเส้นใต้"
+
+msgid "Undo"
+msgstr "เลิกทำ"
+
+msgid "Undo {action}"
+msgstr "เลิกทำ {action}"
+
+msgid "Ungroup"
+msgstr "ยกเลิกการจัดกลุ่ม"
+
+msgid "Uniform"
+msgstr "สม่ำเสมอ"
+
+msgid "Union"
+msgstr "รวม"
+
+msgid "Units"
+msgstr "หน่วย"
+
+msgid "Unknown"
+msgstr "ไม่ทราบ"
+
+msgid "Unlock"
+msgstr "ปลดล็อก"
+
+msgid "Unsaved changes"
+msgstr "การเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
+
+msgid "Unsharp Mask"
+msgstr "มาสก์เพิ่มความคมชัด"
+
+msgid "Untitled"
+msgstr "ไม่มีชื่อ"
+
+msgid "Up"
+msgstr "ขึ้น"
+
+msgid "Update"
+msgstr "อัปเดต"
+
+msgid "Updates"
+msgstr "การอัปเดต"
+
+msgid "UPPERCASE"
+msgstr "ตัวพิมพ์ใหญ่ทั้งหมด"
+
+msgid "Use Default"
+msgstr "ใช้ค่าเริ่มต้น"
+
+msgid "User"
+msgstr "ผู้ใช้"
+
+msgid "Username"
+msgstr "ชื่อผู้ใช้"
+
+msgid "Value"
+msgstr "ค่า"
+
+msgid "Value:"
+msgstr "ค่า:"
+
+msgid "Variables"
+msgstr "ตัวแปร"
+
+msgid "Version"
+msgstr "เวอร์ชัน"
+
+msgid "Version {version}"
+msgstr "เวอร์ชัน {version}"
+
+msgid "Vertical"
+msgstr "แนวตั้ง"
+
+msgid "Vertical Alignment"
+msgstr "การจัดแนวตั้ง"
+
+msgid "Vertical scroll bar"
+msgstr ""
+
+msgid "Vertical Type Tool"
+msgstr "เครื่องมือข้อความแนวตั้ง"
+
+msgid "Vertically"
+msgstr "แนวตั้ง"
+
+msgid "Very High"
+msgstr "สูงมาก"
+
+msgid "Vibrance"
+msgstr "ความสดของสี"
+
+msgid "Video"
+msgstr "วิดีโอ"
+
+msgid "View"
+msgstr "มุมมอง"
+
+msgid "Violet"
+msgstr "ม่วง"
+
+msgid "Visibility"
+msgstr "การมองเห็น"
+
+msgid "Vivid Light"
+msgstr "แสงสด"
+
+msgid "Voice"
+msgstr "เสียง"
+
+msgid "W:"
+msgstr "กว้าง:"
+
+msgid "Warning"
+msgstr ""
+
+msgid "Warnings"
+msgstr "คำเตือน"
+
+msgid "Warp"
+msgstr "บิดรูป"
+
+msgid "Watermark"
+msgstr "ลายน้ำ"
+
+msgid "Wave"
+msgstr "คลื่น"
+
+msgid "Wave…"
+msgstr "คลื่น…"
+
+msgid "Web"
+msgstr "เว็บ"
+
+msgid "Website"
+msgstr "เว็บไซต์"
+
+msgid "Weight"
+msgstr "น้ำหนัก"
+
+msgid "Wet"
+msgstr "เปียก"
+
+msgid "White"
+msgstr "ขาว"
+
+msgid "White Intensity"
+msgstr "ความเข้มสีขาว"
+
+msgid "White Is High"
+msgstr "สีขาวคือค่าสูง"
+
+msgid "Whites"
+msgstr "สีขาว"
+
+msgid "Width"
+msgstr "ความกว้าง"
+
+msgid "Width and Height"
+msgstr "ความกว้างและความสูง"
+
+msgid "Width:"
+msgstr "ความกว้าง:"
+
+msgid "Window"
+msgstr "หน้าต่าง"
+
+msgid "Windows"
+msgstr "หน้าต่าง"
+
+msgid "Words"
+msgstr "คำ"
+
+msgid "Working CMYK"
+msgstr "CMYK ที่ใช้ทำงาน"
+
+msgid "Workspace"
+msgstr "พื้นที่ทำงาน"
+
+msgid "Workspaces"
+msgstr "พื้นที่ทำงาน"
+
+msgid "X"
+msgstr ""
+
+msgid "Y"
+msgstr ""
+
+msgid "Yellow"
+msgstr "เหลือง"
+
+msgid "Yes"
+msgstr "ใช่"
+
+msgid "yesterday"
+msgstr "เมื่อวาน"
+
+msgid "You're offline"
+msgstr ""
+
+msgid "Your changes will be lost if you don't save them."
+msgstr "การเปลี่ยนแปลงของคุณจะหายไปหากไม่บันทึก"
+
+msgid "Zoom"
+msgstr "ย่อ/ขยาย"
+
+msgid "Zoom In"
+msgstr "ขยาย"
+
+msgid "Zoom in"
+msgstr "ขยาย"
+
+msgid "Zoom Out"
+msgstr "ย่อ"
+
+msgid "Zoom out"
+msgstr "ย่อ"
+
+msgid "Zoom Tool"
+msgstr "เครื่องมือย่อ/ขยาย"
+
+msgid "{family} can't be installed"
+msgstr ""
+
+msgid "{family} couldn't be removed: {error}"
+msgstr ""
+
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr ""
+
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr ""
+
+msgid "{family} is installed."
+msgstr ""
+
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} B"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} ไบต์"
+
+msgctxt "@plural"
+msgid "{n} commit"
+msgid_plural "{n} commits"
+msgstr[0] "{n} คอมมิต"
+
+msgid "{n} files"
+msgstr "{n} ไฟล์"
+
+msgctxt "unit"
+msgid "{n} GB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} GiB"
+msgstr ""
+
+msgid "{n} h ago"
+msgstr "{n} ชม. ที่แล้ว"
+
+msgctxt "@plural"
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} รายการ"
+
+msgctxt "unit"
+msgid "{n} KB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} KiB"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} Layer"
+msgid_plural "{n} Layers"
+msgstr[0] "{n} เลเยอร์"
+
+msgctxt "unit"
+msgid "{n} MB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} MiB"
+msgstr ""
+
+msgid "{n} min ago"
+msgstr "{n} นาทีที่แล้ว"
+
+msgctxt "@plural"
+msgid "{n} step"
+msgid_plural "{n} steps"
+msgstr[0] "{n} ขั้นตอน"
+
+msgctxt "unit"
+msgid "{n} TB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} TiB"
+msgstr ""
+
+msgid "{shown} of {total} families"
+msgstr ""
+
+msgid "{styles}, {size}"
+msgstr ""
+
+msgid "{what}, {percent}% of {size}"
+msgstr ""
+
+msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
+
+msgid "−Bin"
+msgstr ""
+
+msgid "● Recording"
+msgstr "● กำลังบันทึก"
